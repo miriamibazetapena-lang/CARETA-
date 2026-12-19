@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#053F44">
+<title>CRED y Vacunas Mirones · Centro de Salud Mirones</title>
+<meta name="description" content="Orientación del Centro de Salud Mirones sobre vacunas por edad, control CRED y cuidados después de vacunarse.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CRED y Vacunas Mirones · Centro de Salud Mirones">
+<meta property="og:description" content="Orientación sobre vacunas por edad, controles CRED y cuidados para tu familia.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="mascot.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#F2F8F7;--surface:#fff;--ink:#0B2A2E;--muted:#4D6A6D;--brand:#0A7C82;--brand-2:#12A0A6;--brand-dark:#053F44;--deep:#053F44;--deeper:#032F33;--soft:#E3F5F2;--soft2:#C9EBE6;--line:#D2E6E3;--amber:#F5B83D;--amber-2:#E6A21A;--sos:#B3342A;--sos-bg:#FFF1ED;--sos-line:#F6C9BE;--r:20px;--sh:0 1px 2px rgba(5,63,68,.06),0 8px 24px rgba(5,63,68,.07);--sh2:0 2px 4px rgba(5,63,68,.08),0 16px 36px rgba(5,63,68,.13)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.68;font-size:16px;padding-bottom:env(safe-area-inset-bottom,0px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+.topbar{background:var(--deeper);color:#CFEDEA;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:38px;padding-top:env(safe-area-inset-top,0px)}
+.tb{display:flex;gap:18px;flex-wrap:wrap}.tb span{display:inline-flex;gap:8px;align-items:center}.tb b{color:#fff}.tb a{color:#fff;font-weight:800;text-decoration:none}
+.tb svg{width:15px;height:15px;stroke:var(--amber);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand img{height:46px;width:auto;display:block;flex:none;border-radius:8px}
+.brand b{display:block;font-size:19px;line-height:1.1;letter-spacing:0;color:var(--deep);font-weight:800}
+.brand small{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--brand);font-weight:800;margin-top:2px}
+nav ul{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+nav ul a{display:block;color:var(--muted);font-weight:600;font-size:14.5px;text-decoration:none;padding:9px 13px;border-radius:999px;transition:background .15s,color .15s}
+nav ul a:hover{background:var(--soft);color:var(--deep)}
+nav ul a.nav-cta{background:var(--deep);color:#fff;padding:10px 18px;font-weight:700;margin-left:6px}nav ul a.nav-cta:hover{background:var(--brand)}
+nav a .sm{display:none}
+.hero{position:relative;margin-top:22px;border-radius:30px;overflow:hidden;color:#fff;padding:56px 56px 96px;display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;background:radial-gradient(900px 420px at 88% 8%,rgba(18,160,166,.55),transparent 60%),radial-gradient(560px 380px at 0% 100%,rgba(245,184,61,.15),transparent 60%),linear-gradient(135deg,#032F33 0%,#05474D 46%,#0A7C82 100%);box-shadow:var(--sh2);animation:rise .6s ease both}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.11) 1.2px,transparent 1.3px);background-size:22px 22px;-webkit-mask-image:linear-gradient(90deg,transparent 10%,#000);mask-image:linear-gradient(90deg,transparent 10%,#000);pointer-events:none}
+.hero>*{position:relative}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:7px 15px;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.pill svg{width:16px;height:16px;stroke:var(--amber);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h1{font-size:clamp(38px,5.8vw,68px);line-height:1.02;margin:20px 0 16px;font-weight:800;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--amber)}
+.hero p{margin:0;max-width:560px;color:#D3EEEA;font-size:18px;line-height:1.75}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero .art{display:grid;place-items:center}
+.hero .art::before{content:"";position:absolute;width:80%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.24),rgba(255,255,255,.05) 62%,transparent 68%)}
+.hero .art img{position:relative;width:100%;max-width:500px;height:auto;background:#fff;border-radius:30px;padding:12px;box-shadow:0 34px 70px rgba(0,0,0,.42),0 0 0 6px rgba(255,255,255,.14);animation:float 6s ease-in-out infinite}
+.fchip{position:absolute;display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.96);color:var(--deep);font-weight:700;font-size:13px;padding:9px 14px;border-radius:14px;box-shadow:var(--sh2)}
+.fchip svg{width:17px;height:17px;stroke:var(--brand);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.f1{top:4%;left:-3%}.f2{bottom:6%;right:-3%}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:22px;background:var(--brand);color:#fff;text-decoration:none;font:inherit;font-weight:700;padding:13px 22px;border:2px solid transparent;border-radius:14px;box-shadow:0 8px 18px rgba(10,124,130,.28);cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.cta:hover{transform:translateY(-1px);background:var(--deep)}
+.cta svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.cta.ghost{background:#fff;color:var(--deep);border-color:var(--brand);box-shadow:none}.cta.ghost:hover{background:var(--soft)}
+.cta.gold{background:var(--amber);color:#2B1A00;box-shadow:0 8px 20px rgba(245,184,61,.38)}.cta.gold:hover{background:var(--amber-2)}
+.hero .cta.ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55)}.hero .cta.ghost:hover{background:rgba(255,255,255,.22)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-52px 24px 0;position:relative;z-index:2}
+.tile{display:flex;gap:16px;align-items:center;text-align:left;background:#fff;border:1px solid var(--line);border-radius:18px;padding:19px 20px;text-decoration:none;color:var(--ink);box-shadow:var(--sh2);cursor:pointer;font:inherit;transition:transform .15s,border-color .15s}
+.tile:hover{transform:translateY(-3px);border-color:var(--brand)}
+.tile .ti{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--soft),var(--soft2));display:grid;place-items:center;flex:none}
+.tile svg{width:25px;height:25px;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tile b{display:block;font-size:15.5px;line-height:1.2}.tile span.s{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.3}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.9fr);gap:22px;margin:30px 0 30px;align-items:start}.main-column{display:grid;align-content:start;gap:20px;min-width:0}.grid>.side{min-width:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.main-column>.chat,.main-column>.game,.grid>.side>.card{min-width:0}
+.main-column>.game{margin:0;border-color:#CFE8E4;background:linear-gradient(180deg,#fff 0%,#F9FCFB 100%)}
+.side>.card{border-radius:22px}
+.contact{position:relative;isolation:isolate;overflow:hidden}
+.contact::after{content:"";position:absolute;z-index:-1;width:190px;height:190px;border-radius:50%;right:-70px;bottom:-110px;border:1px solid rgba(255,255,255,.2);box-shadow:0 0 0 18px rgba(255,255,255,.04),0 0 0 38px rgba(255,255,255,.03)}
+.chat-h{min-height:82px;position:relative}
+.chat-h::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(255,255,255,.14)}
+.chat-h h2,.contact h2,.share h2,.res h2,.where h2{line-height:1.3}
+.tiles{margin-bottom:8px}
+.tile{min-height:88px}
+.tile:focus-visible,.map:focus-visible,.photo-link:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+.ico{width:44px;height:44px;border-radius:14px;background:var(--soft);display:grid;place-items:center;flex:none}
+.ico svg{width:22px;height:22px;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chat{display:flex;flex-direction:column;height:850px;min-height:760px;overflow:hidden;scroll-margin-top:96px}
+.chat-h{display:flex;gap:14px;align-items:center;padding:16px 20px;color:#fff;background:linear-gradient(120deg,var(--deeper),var(--deep) 45%,var(--brand))}
+.chat-h .ico{background:rgba(255,255,255,.16)}.chat-h .ico svg{stroke:#fff}
+.chat-h h2{margin:0;font-size:18px;letter-spacing:-.01em}.chat-h small{color:#BFE6E2;font-size:13px}.chat-h .grow{flex:1;min-width:0}
+.reset,.aa,.expand-chat{font:inherit;font-weight:700;color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.38);border-radius:999px;cursor:pointer;transition:background .15s}
+.reset{font-size:13px;padding:7px 14px}.aa,.expand-chat{font-size:15px;min-width:40px;height:40px;padding:0 10px;display:inline-flex;align-items:center;justify-content:center}.expand-chat{width:40px;border-radius:50%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.38);cursor:pointer}.expand-chat svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.expand-chat:hover{background:rgba(255,255,255,.26)}
+.reset:hover,.aa:hover{background:rgba(255,255,255,.26)}.aa[aria-pressed=true]{background:var(--amber);color:#2B1A00;border-color:var(--amber)}
+#log{flex:1;min-height:0;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px;scroll-behavior:smooth;overscroll-behavior:contain;background:radial-gradient(ellipse at top left,rgba(227,245,242,.55),transparent 56%),linear-gradient(#F8FCFB,#F1F8F7)}
+.row{display:flex;gap:10px;align-items:flex-end;animation:messageIn .18s ease-out both}.row.me{justify-content:flex-end}
+@keyframes messageIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.av{width:40px;height:40px;border-radius:13px;background:#fff;border:1px solid var(--line);flex:none;overflow:hidden;padding:3px}.av img{width:100%;height:100%;object-fit:contain;display:block}
+.bub{max-width:min(86%,620px);padding:15px 18px;line-height:1.72;border-radius:18px;border:1px solid var(--line);background:#fff;overflow-wrap:anywhere;box-shadow:0 1px 2px rgba(5,63,68,.05);border-top-left-radius:6px}
+.bub .who{display:block;font-size:11px;font-weight:800;color:var(--brand);letter-spacing:.08em;text-transform:uppercase;margin-bottom:3px}
+.bub p{margin:0 0 10px}.bub p:last-child{margin:0}.bub a{color:var(--brand);font-weight:700}
+.me .bub{background:linear-gradient(135deg,var(--brand),var(--deep));border-color:transparent;color:#fff;border-radius:18px;border-bottom-right-radius:6px}
+.err .bub{background:var(--sos-bg);border-color:var(--sos-line);color:var(--sos)}
+.dots{display:inline-flex;gap:5px;padding:5px 0}.dots i{width:8px;height:8px;border-radius:50%;background:var(--brand);opacity:.3;animation:b 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.spk{display:inline-flex;gap:6px;align-items:center;margin-top:8px;font:inherit;font-size:12.5px;font-weight:700;color:var(--brand);background:transparent;border:0;padding:4px 0;cursor:pointer}.spk svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.spk.on{color:var(--sos)}
+.agebtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.agebtns button{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--brand);background:var(--soft);color:var(--deep);border-radius:999px;padding:6px 12px;cursor:pointer}.agebtns button:hover{background:var(--soft2)}
+.quick-prompts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.quick-prompts button{min-height:40px;padding:8px 12px;border:1px solid var(--soft2);border-radius:14px;background:#F7FBFA;color:var(--deep);font:inherit;font-size:13px;font-weight:700;cursor:pointer;text-align:left;transition:background .15s,border-color .15s}.quick-prompts button:hover{background:var(--soft);border-color:var(--brand)}.quick-prompts button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.faq{padding:16px 20px 4px;background:#fff}.faq h3{margin:0 0 8px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{font:inherit;font-size:14px;font-weight:600;color:var(--deep);background:var(--soft);border:1px solid var(--soft2);border-radius:999px;padding:8px 14px;cursor:pointer;display:inline-flex;gap:7px;align-items:center;transition:background .15s,border-color .15s}
+.chips button:hover{background:#fff;border-color:var(--brand)}.chips svg{width:15px;height:15px;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+form{display:flex;gap:8px;align-items:center;margin:14px 20px 0;padding:6px 6px 6px 16px;border:1.5px solid var(--line);border-radius:16px;background:#fff}
+form:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px var(--soft2)}
+input{flex:1;min-width:0;font:inherit;border:0;outline:0;background:transparent;color:var(--ink);padding:9px 0}
+.send{width:46px;height:46px;flex:none;border:0;border-radius:12px;background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;cursor:pointer;display:grid;place-items:center}.send svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.send:disabled{opacity:.5;cursor:default}
+.note{display:flex;gap:7px;align-items:center;font-size:12px;color:var(--muted);padding:10px 20px 14px;background:#fff}.note svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2;flex:none}.note a{color:inherit;font-weight:800}
+.side{display:grid;gap:18px}
+.contact{padding:24px;color:#fff;border:0;background:radial-gradient(420px 220px at 100% 0,rgba(18,160,166,.6),transparent 65%),linear-gradient(140deg,var(--deeper),var(--brand));box-shadow:var(--sh2)}
+.contact h2{margin:0 0 6px;font-size:21px;letter-spacing:-.015em}.contact p{margin:0;color:#CBEAE6;font-size:14.5px}.contact .cta{display:flex;width:100%;margin-top:16px}
+.share{padding:20px 22px}.share h2{margin:0 0 6px;font-size:19px}.share p{margin:0;color:var(--muted);font-size:14.5px}.share .cta{display:flex;width:100%;margin-top:14px}
+.res{padding:20px 22px}.res h2{display:flex;gap:12px;align-items:center;margin:0 0 10px;font-size:19px;letter-spacing:-.01em}
+.res a{display:flex;justify-content:space-between;gap:14px;align-items:center;text-decoration:none;color:var(--ink);padding:15px 0;border-top:1px solid var(--line)}.res a:first-of-type{border-top:0}
+.res b{display:block;font-size:14.5px}.res span{font-size:12.5px;color:var(--muted)}.res a svg{width:16px;height:16px;stroke:var(--brand);fill:none;stroke-width:2;flex:none}.res a:hover b{color:var(--brand)}
+.where{padding:20px 22px}.where h2{margin:0 0 14px;font-size:19px;letter-spacing:-.01em}.where h3{margin:18px 0 10px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.map{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);background:var(--soft);border:1px solid var(--soft2);border-radius:16px;padding:14px 16px;transition:border-color .15s}.map:hover{border-color:var(--brand)}
+.map b{display:block;font-size:15.5px}.map span:not(.ico){font-size:13px;color:var(--muted)}.map>div{flex:1;min-width:0}.map>svg{width:18px;height:18px;stroke:var(--brand);fill:none;stroke-width:2;flex:none}.map .ico{background:#fff}
+.hours{display:flex;gap:14px;align-items:center;margin-top:12px;padding:15px 16px;border:1px solid var(--line);border-radius:16px}.hours b{display:block;font-size:15px}.hours span:not(.ico){font-size:13px;color:var(--muted)}.hours>div{flex:1;min-width:0}
+.igf{display:block;width:100%;height:560px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.photo-link{display:flex;align-items:center;gap:14px;margin-top:12px;min-height:92px;padding:17px 18px;border:1px solid var(--soft2);border-radius:16px;background:linear-gradient(135deg,var(--soft),#fff);color:var(--deep);text-decoration:none;transition:border-color .15s,transform .15s}.photo-link:hover{border-color:var(--brand);transform:translateY(-1px)}.photo-link .photo-ico{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#fff;flex:none}.photo-link svg{width:23px;height:23px;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.photo-link b{display:block;font-size:15px}.photo-link small{display:block;margin-top:3px;color:var(--muted);font-size:13px;line-height:1.4}.photo-link .external{margin-left:auto;flex:none;width:17px;height:17px}
+.igl{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-weight:700;font-size:14px;color:var(--deep);text-decoration:none}.igl svg{width:16px;height:16px;stroke:var(--brand);fill:none;stroke-width:2}
+.eyebrow{display:block;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--brand);margin-bottom:2px}
+.g-head{display:flex;gap:14px;align-items:center;margin-bottom:22px}.g-head h2{margin:0;font-size:clamp(21px,3vw,28px);letter-spacing:-.02em}.g-head small{color:var(--muted);font-size:14px}
+.cred,.game{position:relative;overflow:hidden;padding:34px;margin:0 0 24px;scroll-margin-top:96px}
+.cred::before,.game::before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:linear-gradient(90deg,var(--brand),var(--brand-2),var(--amber))}
+.c-intro{margin:0 0 22px;color:var(--muted);font-size:17px;line-height:1.75;max-width:800px}
+.c-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 20px}.c-box:first-child{grid-column:1/-1}
+.c-box{position:relative;border:1px solid var(--soft2);border-radius:18px;padding:23px 20px 21px;background:linear-gradient(170deg,#EAF8F6,#fff);box-shadow:var(--sh)}
+.c-box::before{content:"";position:absolute;left:18px;top:0;width:42px;height:4px;border-radius:0 0 5px 5px;background:var(--brand)}
+.c-box .a{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--brand)}
+.c-box .f{font-size:27px;font-weight:800;color:var(--deep);line-height:1.15;margin:6px 0 6px;letter-spacing:-.02em}.c-box .d{font-size:15px;line-height:1.75;color:var(--muted)}
+.c-cols{display:grid;grid-template-columns:1fr 1fr;gap:38px}.c-cols h3{margin:0 0 12px;font-size:16px}
+.c-cols ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}.c-cols li{display:flex;gap:12px;font-size:15px;line-height:1.65}
+.c-cols li svg{width:18px;height:18px;flex:none;stroke:var(--brand);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-top:3px}
+.c-alert{margin-top:20px;padding:15px 18px;border-radius:16px;background:var(--sos-bg);border:1px solid var(--sos-line);border-left:5px solid var(--sos);color:#6E1E17;font-size:14.5px}.c-alert a{color:inherit;font-weight:800}
+.c-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.c-note{margin:14px 0 0;font-size:12.5px;color:var(--muted)}.c-int{margin:0 0 20px}
+.g-body{max-width:720px;margin:0 auto}.g-intro{margin:0 0 6px;color:var(--muted);font-size:16.5px}
+.g-top{display:flex;justify-content:space-between;font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.g-prog{height:9px;background:var(--soft);border-radius:99px;overflow:hidden}.g-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand-2));border-radius:99px;transition:width .3s}
+.g-q{font-size:clamp(20px,3.2vw,27px);font-weight:800;line-height:1.3;margin:24px 0;letter-spacing:-.015em}
+.g-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g-btn{font:inherit;font-weight:800;font-size:17px;padding:17px;border-radius:16px;border:2px solid var(--brand);background:#fff;color:var(--deep);cursor:pointer;display:flex;gap:8px;align-items:center;justify-content:center;transition:transform .12s}.g-btn:hover:not(:disabled){transform:translateY(-2px)}
+.g-btn.v{background:var(--brand);color:#fff}.g-btn:disabled{cursor:default}.g-btn.right{background:var(--brand);color:#fff;border-color:var(--deep)}.g-btn.wrong{background:var(--sos-bg);border-color:var(--sos-line);color:var(--sos)}.g-btn:disabled:not(.right):not(.wrong){opacity:.45}
+.g-fb{margin-top:16px;border-radius:16px;padding:15px 18px;border:1px solid var(--soft2);background:var(--soft)}.g-fb[hidden]{display:none}.g-fb p{margin:0 0 6px}.g-fb .cta{margin-top:10px}
+.g-score{font-size:46px;font-weight:800;color:var(--brand);margin:8px 0 2px;letter-spacing:-.03em}.g-end{display:flex;flex-wrap:wrap;gap:12px}
+footer{background:var(--deeper);color:#B6DAD6;margin-top:46px;padding:46px 0 28px;font-size:14.5px}
+.ft{display:grid;grid-template-columns:1.5fr 1fr 1.2fr;gap:34px}
+.ft-brand{display:flex;gap:14px;align-items:center;margin-bottom:12px}.ft-brand img{height:64px;width:auto;background:#fff;border-radius:12px;padding:3px}.ft-brand b{display:block;color:#fff;font-size:19px;letter-spacing:-.01em;line-height:1.15}.ft-brand small{display:block;color:var(--amber);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;margin-top:3px}
+footer p{margin:0;max-width:380px}
+footer h4{color:#fff;margin:0 0 12px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase}
+footer a{display:block;color:#CFEDEA;text-decoration:none;padding:4px 0}footer a:hover{color:var(--amber)}
+.ft-h{display:grid;gap:2px}.ft-h b{color:#fff;font-size:17px}
+.ft-note{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;font-size:12.5px;color:#8DBBB6;max-width:none}
+.ft-note a{display:inline;color:#fff;font-weight:700}
+html.lock{overflow:hidden}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(3,47,51,.62);display:flex;align-items:center;justify-content:center;padding:20px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.modal[hidden]{display:none}
+.modal-card{position:relative;background:#fff;border-radius:26px;max-width:470px;width:100%;padding:28px 28px 26px;box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:92vh;overflow:auto;border-top:6px solid var(--amber);animation:rise .35s ease both}
+.modal-card img{display:block;margin:0 auto 8px;width:auto;height:98px;border-radius:12px}.modal-card h2{text-align:center;margin:0 0 2px;font-size:23px;letter-spacing:-.02em;color:var(--deep)}.modal-card .sub{text-align:center;color:var(--muted);margin:0 0 16px}
+.modal-card ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}.modal-card li{display:flex;gap:12px;font-size:15px;line-height:1.45}.modal-card li svg{width:21px;height:21px;flex:none;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}.modal-card li a{color:var(--sos)}
+.modal .x{position:absolute;top:14px;right:14px;width:38px;height:38px;border:0;border-radius:50%;background:var(--soft);color:var(--deep);font-size:24px;line-height:1;cursor:pointer}
+.modal .cta{width:100%;margin-top:20px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+body.chat-expanded{overflow:hidden}
+body.chat-expanded::before{content:"";position:fixed;inset:0;z-index:59;background:rgba(3,47,51,.66);backdrop-filter:blur(4px)}
+.chat.chat-expanded{position:fixed;z-index:60;left:50%;top:50%;transform:translate(-50%,-50%);width:min(920px,calc(100vw - 16px));height:100dvh;min-height:100dvh;margin:0;border-radius:18px;box-shadow:0 28px 100px rgba(0,0,0,.34);scroll-margin:0}
+.chat.chat-expanded .chat-close{display:inline-flex}
+.chat.chat-expanded .chat-h{min-height:68px;padding-top:10px;padding-bottom:10px;flex:none}
+.chat.chat-expanded #log{padding:24px clamp(20px,4vw,52px);flex:1;min-height:0}
+.chat.chat-expanded .bub{max-width:min(88%,780px)}
+.chat.chat-expanded form{flex:none;margin:12px 24px 20px;padding:6px 8px 6px 18px}
+.chat.chat-expanded form input{min-height:48px}
+.chat.chat-expanded .send{width:50px;height:50px}
+form input:focus-visible{outline:0}
+.big body{font-size:19px}.big .bub,.big .g-fb,.big .g-intro{font-size:19px;line-height:1.6}.big .chips button,.big .agebtns button{font-size:16px}.big input{font-size:19px}.big .hero p,.big .contact p,.big .share p,.big .c-intro{font-size:19px}
+.big .res b,.big .map b,.big .hours b{font-size:18px}.big .res span,.big .map span:not(.ico),.big .hours span:not(.ico),.big .tile span.s{font-size:15.5px}.big .tile b{font-size:18px}.big .note,.big .chat-h small{font-size:14px}.big .faq h3{font-size:13px}.big .g-btn{font-size:20px}.big .g-q{font-size:30px}.big .modal-card li{font-size:18px}.big .spk{font-size:15px}
+.big .c-cols li{font-size:18px}.big .c-box .d{font-size:16px}.big .c-box .f{font-size:27px}.big .c-alert{font-size:17px}.big .c-note{font-size:14px}.big footer{font-size:16px}
+@media (max-width:1000px){.tiles{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){nav ul li:first-child{display:none}.hero{grid-template-columns:1fr;padding:40px 28px 92px}.hero .art img{max-width:250px}.fchip{display:none}.grid{grid-template-columns:minmax(0,1fr);gap:18px}.main-column{gap:16px}.ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:1/-1}}
+@media (max-width:760px){nav ul li:nth-child(4){display:none}.topbar .wrap{flex-direction:column;gap:2px;padding:7px 16px;text-align:center}.tb{justify-content:center;gap:12px}.c-cols{grid-template-columns:1fr}.cred,.game{padding:20px 16px}}
+@media (max-width:520px){nav ul li:nth-child(3){display:none}nav a .lg{display:none}nav a .sm{display:inline}.g-btns{grid-template-columns:1fr}.chat{height:690px}.chat-h{padding:14px 16px;gap:10px}.chat-h .ico{display:none}.chat-h h2{font-size:16px}.chat-h small{display:block;font-size:12px;line-height:1.3}.reset{padding:6px 11px;font-size:12px}.aa{height:32px}#log{padding:14px 16px}.bub{max-width:90%}.faq{padding:10px 16px 0}.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}.chips button{flex:none;scroll-snap-align:start}form{margin:12px 16px 0}.note{padding:10px 16px 14px}.hero{padding:34px 22px 88px;border-radius:24px}.hero .cta{width:100%}.actions{gap:0}.tiles{margin:-44px 12px 0;gap:10px}.tile{padding:14px}.tile b{font-size:14.5px}.ft{grid-template-columns:1fr}}
+@media (max-width:460px){nav ul li:nth-child(2){display:none}.brand small{display:none}.brand b{font-size:16px}.tiles{grid-template-columns:1fr}.tb span{font-size:12px}}
+@media (max-width:760px){.cred,.game{padding:26px 22px}.g-head{align-items:flex-start}.c-box{padding:21px 18px}.g-q{line-height:1.45}.hero p{line-height:1.7}}
+.chat-close{display:none;flex:none;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.15);color:#fff;font-size:34px;line-height:1;cursor:pointer;align-items:center;justify-content:center;padding:0 0 4px}
+.chat #log{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-gutter:stable}
+.chat form{flex:none;position:relative;z-index:2;padding-top:6px;padding-bottom:6px;background:#fff}
+@media(max-width:520px){.chat{height:min(82vh,760px);min-height:620px}.chat.chat-writing,.chat.chat-expanded{position:fixed;inset:0;z-index:100;width:100%;height:var(--chat-vh,100dvh);max-height:var(--chat-vh,100dvh);min-height:0;margin:0;border:0;border-radius:0;box-shadow:none;padding-bottom:env(safe-area-inset-bottom,0px)}.chat.chat-writing .chat-h{flex:none;min-height:70px;padding-top:max(12px,env(safe-area-inset-top,0px));gap:9px}.chat.chat-writing .chat-close,.chat.chat-expanded .chat-close{display:inline-flex}.chat.chat-writing .expand-chat,.chat.chat-expanded .expand-chat{display:none}.chat.chat-writing .chat-h .grow{flex:1;min-width:0}.chat.chat-writing .chat-h h2{font-size:16px}.chat.chat-writing .chat-h small{font-size:11px}.chat.chat-writing #log{min-height:0;height:auto;flex:1;padding:15px 14px 18px}.chat.chat-writing .quick-prompts{display:none}.chat.chat-writing form{margin:10px 12px 0;padding:5px 5px 5px 14px;border-radius:999px;box-shadow:0 2px 12px rgba(5,63,68,.12)}.chat.chat-writing form input{min-height:44px}.chat.chat-writing .send{width:46px;height:46px;border-radius:50%}.chat.chat-writing .note{flex:none;padding:7px 13px max(9px,env(safe-area-inset-bottom,0px));font-size:11px;line-height:1.35}.chat.chat-writing .bub{max-width:88%;border-radius:19px;padding:12px 15px;line-height:1.62}.chat.chat-writing .row.me .bub{border-bottom-right-radius:5px}.chat.chat-writing .row:not(.me) .bub{border-bottom-left-radius:5px}.chat.chat-writing .row{gap:7px}.chat.chat-writing .av{width:32px;height:32px;border-radius:50%}.chat.chat-writing .chips{display:none}}
+@media(max-width:520px){body.chat-open{overflow:hidden;touch-action:pan-y}.chat.chat-writing .chat-h .ico{display:grid}}
+
+@media (max-width:520px){body{line-height:1.72}.wrap{padding-left:16px;padding-right:16px}.card{border-radius:18px}.hero{padding:36px 22px 88px}.hero h1{line-height:1.08;letter-spacing:-.02em}.hero p{font-size:17px;line-height:1.72}.tile{padding:17px 16px;gap:13px}.chat-h{padding:16px}.bub{padding:14px 16px;line-height:1.72}.cred,.game{padding:24px 18px}.g-head{gap:11px}.g-head h2{line-height:1.3}.c-grid{gap:12px}.c-box .d{font-size:14.5px;line-height:1.7}.c-cols{gap:24px}.c-cols li{line-height:1.7}.c-intro{font-size:16.5px;line-height:1.72}.c-alert{line-height:1.7;padding:16px}.modal-card{padding:28px 22px 24px}.modal-card li{line-height:1.62}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Ajustes de navegación y lectura en teléfonos */
+@media(max-width:760px){.side{grid-template-columns:1fr}.side>.where{grid-column:auto}.c-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.c-box:first-child{grid-column:1/-1}nav .wrap{height:auto;min-height:72px;align-items:flex-start;flex-direction:column;padding-top:10px;padding-bottom:8px;gap:4px}nav ul{width:100%;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;padding-bottom:3px}nav ul li{display:block!important;flex:none}nav ul a{white-space:nowrap;padding:9px 11px}.igf{height:420px}}
+@media(max-width:520px){.grid{gap:16px;margin-top:24px}.main-column{gap:16px}.main-column>.game{padding:24px 18px}.chat-h{min-height:72px}.side{gap:14px}.c-grid{grid-template-columns:1fr}.c-box:first-child{grid-column:auto}.c-box{padding:22px 19px}.c-box .d{font-size:15px;line-height:1.75}.photo-link{padding:15px 14px}.wrap{padding-left:14px;padding-right:14px}.brand small{display:block}.brand b{font-size:16px}.igf{height:360px}.where{padding:18px 16px}.hero p{font-size:16px}.chat{height:min(82vh,760px);min-height:620px}}
+@media(max-width:380px){.c-box{padding:20px 16px}.photo-link b{font-size:14px}nav ul a{font-size:13px;padding:8px 9px}.igf{height:320px}}
+.big .vq{font-size:18px}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><div class="tb"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Vacunación:</b> lunes a sábado · 8:00 a. m. a 6:00 p. m. (excepto feriados)</span></span></div><div class="tb"><span><svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><span>Emergencias: <a href="tel:106">SAMU 106</a></span></span></div></div></div>
+<nav><div class="wrap">
+  <a class="brand" href="#inicio" aria-label="CRED y Vacunas Mirones, inicio"><img src="logo-sm.jpg" alt="" width="63" height="46"><span><b>CRED y Vacunas</b><small>Centro de Salud Mirones</small></span></a>
+  <ul><li><a href="#asistente">Asistente</a></li><li><a href="#ubicacion"><span class="lg">Dónde encontrarnos</span><span class="sm">Ubicación</span></a></li><li><a href="#cred">CRED</a></li><li><a href="#juego">Mitos y verdades</a></li><li><a class="nav-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSfOUvrdci0WDsDl0iGrBo72NTUcqfDA1hto11pzLucefoS_wg/viewform" target="_blank" rel="noopener">Contáctanos</a></li></ul>
+</div></nav>
+
+<main class="wrap" id="inicio">
+<section class="hero">
+  <div>
+    <span class="pill"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Centro de Salud Mirones</span>
+    <h1>CRED y Vacunas <em>Mirones</em></h1>
+    <p>Control de crecimiento y desarrollo, vacunas por edad y orientación para toda tu familia, en un solo lugar. Tus vacunas quedan registradas en el sistema del Centro de Salud Mirones.</p>
+    <div class="actions"><a class="cta gold" href="#asistente"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg>Preguntar al asistente</a><a class="cta ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfOUvrdci0WDsDl0iGrBo72NTUcqfDA1hto11pzLucefoS_wg/viewform" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Comunícate con nosotros</a><a class="cta ghost" id="wa1" href="https://wa.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-.8.8c-.8-.4-1.6-1.2-2-2l.8-.8-1-2z"/></svg>Compartir por WhatsApp</a></div>
+  </div>
+  <div class="art"><img src="logo.jpg" alt="Logo de CRED y Vacunas Mirones: Tu salud, nuestra prioridad" width="500" height="363"><span class="fchip f1"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Normas técnicas del Minsa</span><span class="fchip f2"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lun a sáb · 8 a. m. a 6 p. m.</span></div>
+</section>
+<div class="tiles"><a class="tile" href="#cred"><span class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.5 2 2 3.5 2s2.5-.5 3.5-2M9 10h.01M15 10h.01M12 3c1 0 2 .7 2 1.5"/></svg></span><span><b>Controles CRED</b><span class="s">Cuándo, qué se hace y qué llevar</span></span></a><button class="tile" type="button" data-ask="esquema"><span class="ti"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b>Vacunas por edad</b><span class="s">Qué le corresponde a cada edad</span></span></button><a class="tile" href="#ubicacion"><span class="ti"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><b>Ubicación y horario</b><span class="s">Cómo llegar y cuándo vacunamos</span></span></a><a class="tile" href="#juego"><span class="ti"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="3"/><path d="M8 10v5M5.5 12.5h5M15.5 11h.01M18 14h.01"/></svg></span><span><b>Mitos y verdades</b><span class="s">Juega y aprende</span></span></a></div>
+
+<div class="grid" aria-label="Orientación, juego y atención del centro">
+  <div class="main-column">
+  <section class="card chat" id="asistente" aria-label="Asistente virtual de CRED y Vacunas">
+    <div class="chat-h">
+      <div class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.600 7.100L4 20l1-4.500A8 8 0 1 1 21 12z"/></svg></div>
+      <button class="chat-close" id="chat-close" type="button" aria-label="Cerrar chat ampliado" title="Cerrar">×</button>
+      <div class="grow"><h2>Asistente virtual</h2><small>CRED y vacunas · Orientación general, no reemplaza una consulta médica</small></div>
+      <button class="expand-chat" id="expand-chat" type="button" aria-label="Ampliar conversación" aria-expanded="false" title="Ampliar conversación"><svg viewBox="0 0 24 24"><path d="M8 4H4v4M16 4h4v4M4 16v4h4M20 16v4h-4"/></svg></button>
+      <button class="aa" id="bigtxt" type="button" aria-pressed="false" aria-label="Letra más grande" title="Letra más grande">Aa</button>
+      <button class="reset" id="reset" type="button">Nueva consulta</button>
+    </div>
+    <div id="log" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Conversación con el asistente"></div>
+        <form id="f" autocomplete="off">
+      <input id="q" maxlength="300" required enterkeyhint="send" placeholder="Escribe tu consulta…" aria-label="Escribe tu consulta">
+      <button class="send" id="s" type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></button>
+    </form>
+    <div class="faq" id="faq"><h3>Preguntas frecuentes</h3><div class="chips" id="chips"></div></div>
+    <div class="note"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>No compartas tu nombre, DNI ni teléfono. Las preguntas abiertas pueden ser respondidas por IA. En una emergencia llama al <a href="tel:106">SAMU 106</a>.</span></div>
+  </section>
+
+  <section class="card game" id="juego" aria-labelledby="g-t">
+  <div class="g-head"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="3"/><path d="M8 10v5M5.5 12.5h5M15.5 11h.01M18 14h.01"/></svg></span><div><span class="eyebrow">Aprende jugando</span><h2 id="g-t">Mitos y verdades sobre vacunas y CRED</h2><small>Juega, aprende y comparte con tu familia</small></div></div>
+  <div id="g-body" class="g-body"></div>
+</section>
+
+  </div>
+  <aside class="side">
+    <section class="card contact" id="contacto">
+      <h2>¿Quieres comunicarte con nosotros?</h2>
+      <p>Déjanos tu consulta, sugerencia o mensaje en nuestro formulario.</p>
+      <a class="cta gold" href="https://docs.google.com/forms/d/e/1FAIpQLSfOUvrdci0WDsDl0iGrBo72NTUcqfDA1hto11pzLucefoS_wg/viewform" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Abrir formulario de contacto</a>
+    </section>
+    <section class="card share">
+      <h2>Comparte esta página</h2>
+      <p>Envía esta página a tus familiares y amigos por WhatsApp.</p>
+      <a class="cta ghost" id="wa2" href="https://wa.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-.8.8c-.8-.4-1.6-1.2-2-2l.8-.8-1-2z"/></svg>Compartir por WhatsApp</a>
+    </section>
+    <section class="card res" id="carne">
+      <h2><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-7a3 3 0 0 0-3 3"/><path d="M20 4v14h-6"/></svg></span>Carné y esquema de vacunación</h2>
+      <a href="https://minsadigital.minsa.gob.pe/login" target="_blank" rel="noopener"><div><b>Descarga tu carné de vacunación</b><span>Minsa Digital · ingresa con tu DNI</span></div><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <a href="https://www.gob.pe/22037" target="_blank" rel="noopener"><div><b>Esquema de vacunación del Minsa</b><span>Esquema nacional; consulta la disponibilidad local</span></div><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </section>
+    <section class="card where" id="ubicacion">
+      <h2>¿Dónde nos pueden encontrar?</h2>
+      <a class="map" href="https://maps.app.goo.gl/czM5xYxJB47T54QS7" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.500-7-11a7 7 0 0 1 14 0c0 5.500-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg></span><div><b>Centro de Salud Mirones</b><span>Toca aquí para ver la ubicación en Google Maps</span></div><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <div class="hours"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Horario de vacunación</b><span>Lunes a sábado · 8:00 a. m. a 6:00 p. m. · Excepto feriados</span></div></div>
+      <h3>Conoce el centro</h3>
+      <a class="photo-link" href="https://www.instagram.com/p/DGTooq_OXQm/?img_index=2" target="_blank" rel="noopener"><span class="photo-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span><span><b>Fotos del Centro de Salud Mirones</b><small>Mira la publicación y más imágenes en Instagram</small></span><svg class="external" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </section>
+  </aside>
+</div>
+<section class="card cred" id="cred" aria-labelledby="c-t">
+  <div class="g-head"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.5 2 2 3.5 2s2.5-.5 3.5-2M9 10h.01M15 10h.01M12 3c1 0 2 .7 2 1.5"/></svg></span><div><span class="eyebrow">Control del niño sano</span><h2 id="c-t">CRED: control de crecimiento y desarrollo</h2><small>Para mamás, papás y cuidadores de niños de 0 a 11 años, 11 meses y 29 días</small></div></div>
+  <p class="c-intro">El CRED, o <b>control del niño sano</b>, es una atención preventiva que realiza una enfermera o un médico y dura en promedio 30 minutos. Sirve para vigilar cómo crece y se desarrolla tu hijo, detectar riesgos a tiempo y acompañarte en su cuidado.</p>
+  <div class="c-grid"><div class="c-box"><div class="a">Recién nacido · 0 a 28 días</div><div class="f">3 controles</div><div class="d">El 1.° antes de los 7 días de vida (desde las 48 horas del alta), el 2.° entre los 7 y 14 días y el 3.° entre los 14 y 21 días.</div></div><div class="c-box"><div class="a">29 días a 11 meses</div><div class="f">7 controles</div><div class="d">A los 1, 2, 3, 4, 6, 7 y 9 meses.</div></div><div class="c-box"><div class="a">1 año</div><div class="f">4 controles</div><div class="d">A los 12, 15, 18 y 21 meses.</div></div><div class="c-box"><div class="a">2, 3 y 4 años</div><div class="f">2 controles por año</div><div class="d">Cada 6 meses, por ejemplo a los 2 años y a los 2 años y 6 meses.</div></div><div class="c-box"><div class="a">5 a 11 años</div><div class="f">1 control al año</div><div class="d">Uno por cada año de edad.</div></div></div>
+  <p class="c-note c-int">El intervalo entre controles se cuenta desde la fecha de tu último control, no desde la edad del niño.</p>
+  <div class="c-cols">
+   <div><h3>¿Qué se hace en el control?</h3><ul><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Examen físico completo (vista, oído, cadera, boca y piel).</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Se miden el peso, la talla y el perímetro de la cabeza.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Vigilancia y pruebas del desarrollo, como la prueba EDI.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Revisión de vacunas, hierro, vitamina A y exámenes de laboratorio.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Consejería de lactancia, alimentación y crianza.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Te preguntan cómo estás tú: tu bienestar también cuida al niño.</span></li></ul></div>
+   <div><h3>¿Qué debes llevar?</h3><ul><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>La <b>Libreta de Cuidado Integral de Salud de la Niña y del Niño</b>, que según la norma se entrega gratis en el primer control.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>El DNI de tu hijo (o el certificado de nacido vivo) y tu DNI.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>En los primeros controles, tu carné de atención prenatal o materna.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Ropa fácil de quitar, para pesar y medir bien.</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Tus dudas anotadas: alimentación, sueño, llanto o desarrollo.</span></li></ul></div>
+  </div>
+  <div class="c-alert">⚠ <b>Lleva a tu hijo de inmediato al centro de salud</b> si no lacta bien o se ahoga con la leche, tiene fiebre mayor de 38 °C que no baja, vómitos frecuentes, está muy adormecido, respira con dificultad, no puede tomar líquidos, tiene diarrea abundante, labios o piel azulados o morados, convulsiones, un llanto distinto al habitual o no responde a ruidos fuertes. En una emergencia llama al SAMU <a href="tel:106">106</a>.</div>
+  <div class="c-actions"><button class="cta" id="cred-ask" type="button">Preguntar al asistente sobre CRED</button><a class="cta ghost" href="https://www.gob.pe/institucion/minsa/informes-publicaciones/7857089-norma-tecnica-de-salud-para-el-control-de-crecimiento-y-desarrollo-del-nino-nts-n-238-minsa-dgiesp-2025" target="_blank" rel="noopener">Norma técnica (NTS 238-2025)</a></div>
+  <p class="c-note">Información según la norma técnica vigente del Minsa (NTS N.° 238-MINSA/DGIESP-2025, aprobada con la R. M. N.° 682-2025/MINSA del 13 de octubre de 2025) y, para el hierro, la NTS N.° 213-MINSA/DGIESP-2024. Las fechas y los horarios de tus controles los confirma el personal de salud del Centro de Salud Mirones.</p>
+</section>
+
+</main>
+<footer><div class="wrap">
+  <div class="ft">
+   <div><div class="ft-brand"><img src="logo-sm.jpg" alt="" width="88" height="64"><div><b>CRED y Vacunas Mirones</b><small>Tu salud, nuestra prioridad</small></div></div><p>Este asistente orienta de forma general y no reemplaza la indicación de tu médico o enfermera. No escribas datos personales en el chat.</p></div>
+   <div><h4>Horario de vacunación</h4><div class="ft-h"><b>Lunes a sábado</b><span>8:00 a. m. a 6:00 p. m.</span><span>Excepto feriados</span></div></div>
+   <div><h4>Enlaces</h4><a href="https://maps.app.goo.gl/czM5xYxJB47T54QS7" target="_blank" rel="noopener">Ubicación en Google Maps</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSfOUvrdci0WDsDl0iGrBo72NTUcqfDA1hto11pzLucefoS_wg/viewform" target="_blank" rel="noopener">Formulario de contacto</a><a href="https://minsadigital.minsa.gob.pe/login" target="_blank" rel="noopener">Carné de vacunación digital (Minsa Digital)</a><a href="https://www.gob.pe/22037-vacunas-del-esquema-nacional-de-vacunacion-en-el-peru" target="_blank" rel="noopener">Esquema Nacional de Vacunación</a><a href="https://www.gob.pe/institucion/minsa/informes-publicaciones/7857089-norma-tecnica-de-salud-para-el-control-de-crecimiento-y-desarrollo-del-nino-nts-n-238-minsa-dgiesp-2025" target="_blank" rel="noopener">Norma técnica CRED (NTS 238-2025)</a></div>
+  </div>
+  <p class="ft-note">Información basada en el Esquema Nacional de Vacunación del Minsa (NTS 196-2022, actualizada en 2026), la NTS N.° 238-MINSA/DGIESP-2025 (CRED) y la NTS N.° 213-MINSA/DGIESP-2024 (anemia). En una emergencia llama al SAMU <a href="tel:106">106</a>.</p>
+</div></footer>
+
+<div class="modal" id="aviso" role="dialog" aria-modal="true" aria-labelledby="av-t" hidden>
+  <div class="modal-card">
+    <button class="x" id="av-x" type="button" aria-label="Cerrar aviso">×</button>
+    <img src="logo-sm.jpg" alt="CRED y Vacunas Mirones" width="135" height="98">
+    <h2 id="av-t">Bienvenido a CRED y Vacunas Mirones</h2>
+    <p class="sub">Asistente virtual del <b>Centro de Salud Mirones</b></p>
+    <ul>
+      <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Horario de vacunación:</b> lunes a sábado, de 8:00 a. m. a 6:00 p. m., excepto feriados.</span></li>
+      <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>Este asistente orienta de forma general y <b>no reemplaza</b> la consulta con el médico o la enfermera.</span></li>
+      <li><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>No escribas tu DNI, teléfono ni otros datos personales en el chat.</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg><span>En una emergencia llama al SAMU <a href="tel:106"><b>106</b></a>.</span></li>
+    </ul>
+    <button class="cta" id="av-ok" type="button">Entendido</button>
+  </div>
+</div>
+<script>
+var noFocus=false;
+var log=document.getElementById("log"),q=document.getElementById("q"),s=document.getElementById("s"),faq=document.getElementById("faq"),hist=[],busy=false,cache={},apiN=0,lastKey=null,MAXAPI=8;
+var chatPanel=document.getElementById("asistente"),chatClose=document.getElementById("chat-close"),expandChat=document.getElementById("expand-chat");
+function mobileChat(){return window.matchMedia&&window.matchMedia("(max-width: 520px)").matches}
+function updateChatViewport(){var vv=window.visualViewport;var h=vv?vv.height:window.innerHeight;document.documentElement.style.setProperty("--chat-vh",Math.max(260,Math.round(h))+"px")}
+function openChatView(){if(!mobileChat())return;chatPanel.classList.add("chat-writing");document.body.classList.add("chat-open");updateChatViewport();setTimeout(function(){chatPanel.scrollIntoView({block:"start",behavior:"smooth"});log.scrollTop=log.scrollHeight},80)}
+function closeChatView(){chatPanel.classList.remove("chat-writing","chat-expanded");document.body.classList.remove("chat-open","chat-expanded");if(expandChat){expandChat.setAttribute("aria-expanded","false");expandChat.setAttribute("aria-label","Ampliar conversación");expandChat.title="Ampliar conversación"}if(document.activeElement===q)q.blur()}
+function toggleChatSize(){if(mobileChat()){openChatView();return}if(chatPanel.classList.contains("chat-expanded")){closeChatView();return}chatPanel.classList.add("chat-expanded");document.body.classList.add("chat-expanded");expandChat.setAttribute("aria-expanded","true");expandChat.setAttribute("aria-label","Reducir conversación");expandChat.title="Reducir conversación";setTimeout(function(){log.scrollTop=log.scrollHeight;chatClose.focus()},40)}
+if(expandChat)expandChat.addEventListener("click",toggleChatSize);
+q.addEventListener("focus",openChatView);
+if(chatClose)chatClose.addEventListener("click",closeChatView);
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&(chatPanel.classList.contains("chat-expanded")||chatPanel.classList.contains("chat-writing")))closeChatView()});
+window.addEventListener("resize",function(){updateChatViewport();if(!mobileChat())closeChatView()});
+if(window.visualViewport){window.visualViewport.addEventListener("resize",updateChatViewport);window.visualViewport.addEventListener("scroll",updateChatViewport)}
+updateChatViewport();
+var ICO={cal:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',heart:'<svg viewBox="0 0 24 24"><path d="M12 21s-7-4.500-9.500-9A5.500 5.500 0 0 1 12 6a5.500 5.500 0 0 1 9.500 6C19 16.500 12 21 12 21z"/></svg>',id:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 11h.01M7 15c.5-2 3.500-2 4 0M14 10h4M14 14h4"/></svg>',fire:'<svg viewBox="0 0 24 24"><path d="M14 14.800V4a2 2 0 0 0-4 0v10.800a4 4 0 1 0 4 0z"/></svg>',warn:'<svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5"/></svg>',mail:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',pin:'<svg viewBox="0 0 24 24"><path d="M12 21s-7-5.500-7-11a7 7 0 0 1 14 0c0 5.500-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>'};
+var FAQ=[["cal","Esquema de vacunas","esquema"],["heart","Cuidados posteriores","despues"],["id","Carné de vacunación","carne"],["fire","Fiebre o dolor","fiebre"],["warn","Señales de alarma","alarma"],["pin","Dónde queda","ubicacion"],["mail","Contactar al centro","contacto"]];
+var QTXT={esquema:"¿Qué vacunas me tocan según mi edad?",despues:"¿Qué debo hacer después de vacunarme?",carne:"¿Dónde puedo consultar o descargar mi carné de vacunación?",fiebre:"Tengo fiebre o dolor después de la vacuna, ¿qué hago?",alarma:"¿Cuándo debo ir a emergencia después de vacunarme?",ubicacion:"¿Dónde queda el centro de salud?",contacto:"Quiero comunicarme con el personal del centro de salud"};
+// ---- Respuestas preparadas (no usan la IA ni gastan cuota) ----
+var T={
+despues:"**Después de vacunarte:**\n• Quédate unos 15 a 30 minutos en el centro de salud para que te observen.\n• Tus vacunas quedan registradas en el sistema. Pregunta cuándo te toca la próxima dosis.\n• No frotes la zona de la inyección. Si duele, puedes usar una compresa fría y limpia.\n• Bebe líquidos, usa ropa ligera y descansa.\n• Es normal sentir molestias leves por uno o dos días.",
+normal:"**Reacciones comunes y pasajeras:**\n• Dolor, enrojecimiento o leve hinchazón donde te pusieron la vacuna.\n• Fiebre baja, cansancio, dolor de cabeza o de músculos.\n• En bebés: algo de irritabilidad o más sueño de lo habitual.\n\nSuelen mejorar solas en 1 a 3 días. Son señal de que el cuerpo está creando defensas.",
+fiebre:"**Si hay fiebre o malestar:**\n• Hidrátate (o ofrece pecho o líquidos al bebé) y usa ropa ligera.\n• Para bajar la fiebre o el dolor, consulta al personal de salud qué medicamento y qué dosis usar. En niños depende del peso y del producto: sigue la indicación médica o la etiqueta.\n• No des aspirina a niños.\n• Si la fiebre es muy alta o dura más de 2 o 3 días, acude al centro de salud.",
+alarma:"⚠️ **Busca atención médica de inmediato si hay:**\n• Dificultad para respirar o silbidos en el pecho.\n• Hinchazón de cara, labios o garganta.\n• Ronchas extendidas por el cuerpo.\n• Desmayo, mareo intenso o piel muy pálida.\n• Convulsiones.\n• Fiebre muy alta que no cede, o llanto inconsolable por más de 3 horas en un bebé.\n• Somnolencia extrema o dificultad para despertar.\n\nAcude a emergencia o llama al SAMU: **106**. Para orientación general puedes llamar a Infosalud: **113**.",
+cuidado:"**Cuidado de la zona vacunada:**\n• Mantén la zona limpia y seca; no la frotes ni la masajees.\n• Una compresa fría y limpia puede aliviar el dolor.\n• Puedes bañarte con normalidad y retomar tus actividades; seca sin frotar.\n• No uses pomadas, hierbas ni remedios caseros sobre la inyección.\n• Si el enrojecimiento crece, sale pus o el dolor empeora, acude al centro de salud.",
+antes:"**Antes de vacunarte, avisa al personal de salud si:**\n• Tienes fiebre o una enfermedad aguda ese día.\n• Has tenido una reacción alérgica fuerte a una vacuna antes.\n• Estás embarazada o dando de lactar.\n• Tomas medicamentos que bajan las defensas o tienes una enfermedad crónica.\n\nLleva tu DNI: con él se registra tu dosis en el sistema.",
+embarazo:"Algunas vacunas se recomiendan durante el embarazo y otras se evitan. Antes de vacunarte, **cuéntale siempre al personal de salud que estás embarazada o dando de lactar**. Ellos te indicarán cuáles te corresponden.",
+alergia:"Las reacciones alérgicas graves a una vacuna son poco frecuentes y suelen aparecer en los primeros minutos; por eso te piden esperar en el centro de salud. Si tuviste una reacción fuerte antes, díselo al personal de salud antes de la siguiente dosis.",
+olvido:"Si se atrasó una dosis, **en general no hace falta empezar de nuevo**: se continúa donde se quedó. Acércate cuanto antes al Centro de Salud Mirones con tu DNI para que revisen tu registro y te indiquen cómo ponerte al día.",
+carne:"En el Centro de Salud Mirones no se entrega carné físico: tus vacunas quedan registradas en el sistema.\n\nPuedes **descargar tu carné digital en Minsa Digital** ingresando con tu DNI (mira la tarjeta *Carné y esquema de vacunación* de esta página), o consultar en el centro de salud qué vacunas recibiste y cuándo te toca la siguiente.",
+esquema:"El esquema nacional del Ministerio de Salud incluye las vacunas para cada etapa de la vida: bebés, niños, adolescentes, adultos y gestantes. Fue actualizado en 2026.\n\nPuedes ver qué vacunas corresponden a cada edad en la tarjeta **Carné y esquema de vacunación** de esta página. Para tu caso particular, consulta en el Centro de Salud Mirones.",
+ubicacion:"Estamos en el **Centro de Salud Mirones**. Toca la tarjeta **¿Dónde nos pueden encontrar?** de esta página para abrir la ubicación en Google Maps.\n\nPara conocer los horarios de vacunación, consulta directamente en el centro de salud.",
+costo:"Las vacunas del esquema nacional se aplican de forma gratuita en los establecimientos del Ministerio de Salud. Para confirmar si la vacuna que buscas está incluida, consulta en el Centro de Salud Mirones.",
+contacto:"Para comunicarte con el personal del Centro de Salud Mirones, deja tu mensaje en nuestro **formulario de contacto**. Toca el botón **Contáctanos** de esta página o {{FORM}}.\n\nAquí en el chat no escribas tu DNI ni tu teléfono.",
+saludo:"¡Hola! Soy el asistente de CRED y Vacunas Mirones. Elige una pregunta frecuente o escribe tu duda.",
+gracias:"¡Con gusto! Si tienes otra duda sobre vacunas, aquí estoy.",
+datos:"Por tu privacidad, no escribas tu DNI ni tu teléfono en este chat. Vuelve a escribir tu pregunta sin esos datos."
+};
+var R=[
+["datos",/(\b\d{8}\b|\b9\d{8}\b|\b9\d{2}[ -]\d{3}[ -]\d{3}\b)/],
+["alarma",/(no (puedo|puede|pueden) respirar|dificultad (para|al) respirar|(me|le) falta el aire|se ahoga|ahogo|convuls|desmay|inconsciente|no reacciona|no despierta|muy dormid|hinchazon.*(cara|labio|garganta|lengua|boca)|(cara|labios|garganta|lengua|boca) hinchad|labios (morados|azules)|se puso morad|ronchas (por|en) todo|emergencia|urgencia|senales? de alarma|signos? de alarma|cuando (debo|tengo que|puedo) (ir|acudir|consultar)|es grave|peligro)/],
+["contacto",/(contactar|contacto|comunicarme|comunicar con|hablar con (alguien|una persona|el personal|la enfermera|un medico|un doctor|ustedes)|formulario|reclamo|queja|sugerencia|dejar un mensaje|mensaje al centro|escribir al centro|llamar al centro|numero del centro)/],
+["fiebre",/(fiebre|calentura|temperatura|paracetamol|ibuprofeno|analges|pastilla|medicina|calmante|dolor de cabeza|malestar general)/],
+["cuidado",/(zona|brazo|pierna|inyeccion|pinchazo|hinchad|enrojec|bulto|moret|compresa|frot|duele|dolor|banar|duchar|ejercicio|deporte|trabajar|actividades)/],
+["embarazo",/(embaraz|gestan|lactan|amamant|dar de lactar)/],
+["alergia",/(alerg|anafil)/],
+["normal",/(normal|reaccion|efecto|sintoma|malestar|sueno|cansanc|irritab|llor|molestia|es comun)/],
+["olvido",/(olvid|atras|se me paso|falte|no (fui|me puse)|dosis pendiente|perdi la cita)/],
+["carne",/(carne|carnet|constancia|certificado|descargar|minsa digital|registro de vacunas|mis vacunas|que vacunas (me|le) (pusieron|aplicaron)|historial)/],
+["ubicacion",/(donde (queda|estan|esta|se ubica|los encuentro|puedo ir)|ubicacion|direccion|como llego|mapa|horario|atienden|abierto|a que hora|telefono del centro)/],
+["costo",/(gratis|gratuit|cuesta|costo|precio|pagar|cobran)/],
+["antes",/(antes de (vacun|ponerme|ir)|requisit|que (debo|tengo que) (llevar|saber)|puedo vacunarme (si|con)|resfr|gripe)/],
+["despues",/(despues|luego de|tras (la|de)|que hago|que debo hacer|cuidados)/],
+["esquema",/(esquema|calendario|que vacunas|cuales vacunas|vacunas (me|le) (tocan|corresponden)|nino|bebe|recien nacido|adulto mayor|adolescente|cuando (me|le) toca|proxima dosis|refuerzo)/],
+["saludo",/^(hola|buenas|buenos dias|buenas tardes|buenas noches)\W*$/],
+["gracias",/^.{0,40}(gracias|chau|adios|listo|ok)\W*$/]
+];
+function norm(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+var FORM="https://docs.google.com/forms/d/e/1FAIpQLSfOUvrdci0WDsDl0iGrBo72NTUcqfDA1hto11pzLucefoS_wg/viewform";
+function fmt(t){return esc(t).replace(/\{\{FORM\}\}/g,'<a href="'+FORM+'" target="_blank" rel="noopener">abre el formulario de contacto</a>').split(/\n{2,}/).map(function(p){p=p.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*(.+?)\*/g,"<i>$1</i>").replace(/^\s*[*\-]\s+/gm,"• ").replace(/\n/g,"<br>");return "<p>"+p+"</p>"}).join("")}
+function bot(html){var r=document.createElement("div");r.className="row";r.innerHTML='<div class="av"><img src="mascot.png" alt=""></div><div class="bub"><span class="who">CRED y Vacunas</span><div class="t">'+html+'</div></div>';log.appendChild(r);log.scrollTop=log.scrollHeight;return r.querySelector(".t")}
+function me(text){var r=document.createElement("div");r.className="row me";var b=document.createElement("div");b.className="bub";b.textContent=text;r.appendChild(b);log.appendChild(r);log.scrollTop=log.scrollHeight}
+function push(role,text){hist.push({role:role,text:text});if(hist.length>12)hist=hist.slice(-12)}
+function done(){busy=false;s.disabled=false;log.scrollTop=log.scrollHeight;if(!noFocus&&!mobileChat())q.focus()}
+var HINT="<p><small>¿Tu duda es otra? Escríbela con más detalle.</small></p>";
+// ---- Vacunas por edad, horario y chips nuevos ----
+var DOTS='<span class="dots" aria-label="Escribiendo"><i></i><i></i><i></i></span>';
+ICO.clock='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+ICO.game='<svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="3"/><path d="M8 10v5M5.500 12.500h5M15.500 11h.01M18 14h.01"/></svg>';
+FAQ=[["cal","Vacunas por edad","esquema"],["heart","Cuidados posteriores","despues"],["id","Carné de vacunación","carne"],["fire","Fiebre o dolor","fiebre"],["warn","Señales de alarma","alarma"],["clock","Horario","horario"],["pin","Dónde queda","ubicacion"],["mail","Contactar al centro","contacto"],["game","Mitos y verdades","juego"]];
+QTXT.horario="¿Cuál es el horario de vacunación?";QTXT.esquema="¿Qué vacunas corresponden según la edad?";
+var CONF="\n\n*Información general del esquema nacional del Minsa (actualizado en 2026). Las dosis y fechas exactas las confirma el personal de salud en el Centro de Salud Mirones.*";
+T.horario="**Horario de vacunación:**\nLunes a sábado, de 8:00 a. m. a 6:00 p. m., excepto feriados. Domingos y feriados no hay vacunación.\n\nEstamos en el **Centro de Salud Mirones**. Toca la tarjeta **¿Dónde nos pueden encontrar?** de esta página para ver la ubicación.";
+T.ubicacion="Estamos en el **Centro de Salud Mirones**. Toca la tarjeta **¿Dónde nos pueden encontrar?** de esta página para abrir la ubicación en Google Maps.\n\n**Horario de vacunación:** lunes a sábado, de 8:00 a. m. a 6:00 p. m., excepto feriados.";
+T.embarazo="**Gestantes:**\n• Influenza.\n• Tdap (difteria, tos ferina y tétanos): protege también al bebé.\n• Hepatitis B, si no tienes el esquema completo (tres dosis).\n• Vacuna contra el virus respiratorio sincitial (VRS), entre las semanas 32 y 36 de embarazo.\n\nEl personal de salud te dirá en qué semana corresponde cada una. **Avísale siempre que estás embarazada o dando de lactar** antes de vacunarte."+CONF;
+var iu=R.findIndex(function(r){return r[0]==="ubicacion"});
+R.splice(iu,0,["horario",/(horario|a que hora|atienden|cuando atienden|abierto|abren|feriado|sabado|domingo)/]);
+// ---- Voz: leer la respuesta en voz alta ----
+var SPEECH="speechSynthesis" in window&&"SpeechSynthesisUtterance" in window,speaking=null;
+function voiceEs(){var v=speechSynthesis.getVoices()||[],pref=["es-PE","es-MX","es-US","es-419","es-AR","es-CO","es-ES"],i,j;for(i=0;i<pref.length;i++)for(j=0;j<v.length;j++)if(v[j].lang.replace("_","-")===pref[i])return v[j];for(j=0;j<v.length;j++)if(/^es/i.test(v[j].lang))return v[j];return null}
+function stopSpeak(){if(SPEECH)speechSynthesis.cancel();if(speaking){speaking.classList.remove("on");speaking.lastChild.textContent="Escuchar";speaking=null}}
+function speak(text,btn){
+  if(speaking===btn){stopSpeak();return}
+  stopSpeak();
+  var u=new SpeechSynthesisUtterance(text.replace(/[•⚠️]/g,", ").replace(/\s+/g," ").trim());u.lang="es-PE";var v=voiceEs();if(v){u.voice=v;u.lang=v.lang}u.rate=.95;
+  u.onend=u.onerror=function(){if(speaking===btn)stopSpeak()};
+  speaking=btn;btn.classList.add("on");btn.lastChild.textContent="Detener";speechSynthesis.speak(u);
+}
+function spkBtn(getText){var b=document.createElement("button");b.type="button";b.className="spk";b.setAttribute("aria-label","Escuchar esta respuesta en voz alta");b.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.500 8.500a5 5 0 0 1 0 7M19 6a8.500 8.500 0 0 1 0 12"/></svg><span>Escuchar</span>';b.onclick=function(){speak(getText(),b)};return b}
+function addSpeak(t){if(!SPEECH)return;t.parentNode.appendChild(spkBtn(function(){var c=t.cloneNode(true);[].forEach.call(c.querySelectorAll("small"),function(s){s.remove()});return c.textContent}))}
+window.addEventListener("pagehide",stopSpeak);
+// ---- Chat con respuestas preparadas ----
+function welcome(){var t=bot("<p>¡Hola! Soy el asistente de CRED y Vacunas Mirones. Puedo orientarte sobre <b>vacunas según la edad</b>, <b>controles CRED</b> y cuidados después de vacunarse. ¿Qué necesitas saber?</p>");addSpeak(t);var d=document.createElement("div");d.className="quick-prompts";[["Vacunas y control según la edad","¿Qué vacunas y control CRED le corresponden según la edad?"],["Calendario CRED","¿Cuándo le toca su control CRED?"],["Después de vacunarse","¿Qué cuidados necesita después de vacunarse?"]].forEach(function(item){var b=document.createElement("button");b.type="button";b.textContent=item[0];b.onclick=function(){d.remove();ask(item[1])};d.appendChild(b)});t.parentNode.appendChild(d);lastKey=null;pendingAge=false}
+async function api(text){
+  var nk=norm(text).trim(),t=bot(DOTS);
+  if(cache[nk]){setTimeout(function(){t.innerHTML=fmt(cache[nk]);addSpeak(t);push("model",cache[nk]);done()},250);return}
+  if(apiN>=MAXAPI){t.innerHTML=fmt("Por ahora alcanzaste el límite de consultas abiertas de esta conversación. Puedes continuar con las preguntas frecuentes o acercarte al Centro de Salud Mirones.");done();return}
+  if(location.protocol==="file:"){t.innerHTML=fmt("Para responder preguntas abiertas necesito conectarme con el asistente del sitio. Publica el proyecto completo en Netlify con la variable segura GEMINI_API_KEY configurada. Las preguntas frecuentes siguen disponibles aquí.");done();return}
+  apiN++;
+  try{
+    var ctl=new AbortController(),tm=setTimeout(function(){ctl.abort()},35000);
+    var r=await fetch("/api/chat",{method:"POST",signal:ctl.signal,headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:hist})});clearTimeout(tm);
+    var j=await r.json().catch(function(){return{}});
+    if(j.reply){cache[nk]=j.reply;t.innerHTML=fmt(j.reply);addSpeak(t);push("model",j.reply)}
+    else{apiN--;t.closest(".row").classList.add("err");t.textContent=j.error||"No pude responder ahora. Intenta de nuevo o consulta con el personal de salud."}
+  }catch(e){apiN--;t.closest(".row").classList.add("err");t.textContent=(e&&e.name==="AbortError")?"La respuesta tardó demasiado. Intenta de nuevo.":"No hay conexión con el asistente. Revisa la publicación en Netlify e intenta otra vez."}
+  done();
+}
+// ---- Letra grande ----
+var bigBtn=document.getElementById("bigtxt");
+function setBig(on){document.documentElement.classList.toggle("big",on);bigBtn.setAttribute("aria-pressed",on?"true":"false");try{localStorage.setItem("vacumir-big",on?"1":"0")}catch(e){}}
+bigBtn.onclick=function(){setBig(!document.documentElement.classList.contains("big"))};
+try{if(localStorage.getItem("vacumir-big")==="1")setBig(true)}catch(e){}
+// ---- Compartir por WhatsApp ----
+var WA_URL="https://wa.me/?text="+encodeURIComponent("CRED y Vacunas · Centro de Salud Mirones: orientación sobre el control CRED y las vacunas que le corresponden a tu familia según la edad. Entra aquí: "+location.href.split("#")[0]);
+["wa1","wa2"].forEach(function(id){var a=document.getElementById(id);if(a)a.href=WA_URL});
+// ---- Aviso de bienvenida ----
+var av=document.getElementById("aviso");
+function openAviso(){av.hidden=false;document.documentElement.classList.add("lock");document.getElementById("av-ok").focus()}
+function closeAviso(){av.hidden=true;document.documentElement.classList.remove("lock")}
+document.getElementById("av-ok").onclick=closeAviso;document.getElementById("av-x").onclick=closeAviso;
+av.addEventListener("click",function(e){if(e.target===av)closeAviso()});
+document.addEventListener("keydown",function(e){
+  if(av.hidden)return;
+  if(e.key==="Escape"){closeAviso();return}
+  if(e.key==="Tab"){var f=[].slice.call(av.querySelectorAll("button,a[href]")),first=f[0],last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}
+});
+// ---- Juego: mitos y verdades ----
+var G=[
+["Las vacunas causan autismo.",false,"Muchos estudios hechos en distintos países no han encontrado relación entre las vacunas y el autismo. Vacunarse protege de enfermedades graves.","Vacunas"],
+["Tener fiebre baja o dolor en el brazo después de vacunarse puede ser normal.",true,"Son reacciones comunes y pasajeras que suelen mejorar en 1 a 3 días. Si aparecen señales de alarma, como dificultad para respirar o hinchazón de cara, acude a emergencia.","Vacunas"],
+["Ponerle varias vacunas a un bebé debilita su sistema de defensas.",false,"El cuerpo de un bebé enfrenta muchos microbios cada día. Las vacunas del esquema se programan para aplicarse con seguridad en las edades indicadas.","Vacunas"],
+["Las vacunas son solo para los niños.",false,"Adolescentes, adultos, gestantes y adultos mayores también tienen vacunas: VPH, refuerzo de tétanos y difteria, influenza, neumococo y otras, según cada caso.","Vacunas"],
+["Después de vacunarte conviene quedarte unos 15 a 30 minutos en el centro de salud.",true,"Es para observar que no haya una reacción alérgica, que es poco frecuente y suele aparecer en los primeros minutos.","Vacunas"],
+["Si se me pasó la fecha de una dosis, tengo que empezar el esquema desde cero.",false,"En general se continúa donde se quedó. Acércate al centro de salud para que revisen tu registro y te indiquen cómo ponerte al día.","Vacunas"],
+["Las vacunas del esquema nacional se aplican gratis en los establecimientos del Ministerio de Salud.",true,"Así es. Para confirmar si la vacuna que buscas está incluida, consulta en el Centro de Salud Mirones.","Vacunas"],
+["La vacuna inyectable contra la influenza te puede contagiar la influenza.",false,"No contiene virus vivo, por eso no puede causarte la enfermedad. Un malestar leve después de vacunarte es una reacción normal.","Vacunas"],
+["Las mujeres embarazadas nunca deben vacunarse.",false,"Algunas vacunas se recomiendan durante el embarazo, como influenza y Tdap, y otras se evitan. Cuéntale siempre al personal de salud que estás embarazada.","Vacunas"],
+["El CRED es solo para recién nacidos.",false,"El CRED acompaña a niñas y niños desde que nacen hasta los 11 años, 11 meses y 29 días.","CRED"],
+["Si mi niño se ve sano y no se enferma, no necesita sus controles CRED.",false,"El CRED es preventivo: ayuda a vigilar el crecimiento y desarrollo y a detectar riesgos a tiempo, aunque el niño se vea sano.","CRED"],
+["En el CRED se revisan el crecimiento y el desarrollo, no solo el peso.",true,"El personal también mide la talla y el perímetro de la cabeza según la edad, vigila el desarrollo, revisa vacunas y brinda orientación a la familia.","CRED"],
+["Si mi hijo faltó a un control CRED, ya no sirve llevarlo después.",false,"Sí conviene continuar sus controles. Consulta con el establecimiento para que el personal de salud indique cuándo llevarlo y retome su seguimiento.","CRED"],
+["Los controles CRED son únicamente para cuando el niño está enfermo.",false,"Son controles preventivos: sirven para seguir el crecimiento y desarrollo y orientar a la familia, incluso cuando el niño parece estar bien.","CRED"],
+["En el primer control se puede recibir la Libreta de Cuidado Integral de Salud de la Niña y del Niño.",true,"La norma indica que se entrega gratuitamente en el primer control. Consulta en el establecimiento si necesitas confirmar disponibilidad o formato.","CRED"],
+["En el CRED, un resultado de tamizaje por sí solo confirma un diagnóstico.",false,"Las pruebas de tamizaje ayudan a identificar si hace falta una evaluación más completa; no son un diagnóstico. El personal de salud explica los resultados y los pasos siguientes.","CRED"],
+["La fecha del siguiente control CRED debe confirmarla el personal de salud según el último control.",true,"El intervalo se cuenta desde la fecha del último control. Anota la fecha indicada por enfermería o medicina para mantener el seguimiento.","CRED"],
+["El hierro para un niño se debe dar siempre en la misma cantidad, sin importar su edad o antecedentes.",false,"La cantidad y duración dependen del caso y deben indicarlas en el control. No cambies la dosis sin consultar al personal de salud.","CRED"]
+];
+var NQ=10;
+var PER_TOPIC=5;
+var gs=document.getElementById("g-body"),gi=0,gscore=0,gorder=[];
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function gIntro(){stopSpeak();gs.innerHTML='<p class="g-intro">Pon a prueba lo que sabes sobre <b>CRED y vacunas</b>: jugarás 5 preguntas de cada tema, en orden aleatorio. Al responder verás una explicación sencilla.</p><button class="cta" id="g-go" type="button">Comenzar</button>';document.getElementById("g-go").onclick=gStart}
+function gStart(){var vacs=shuffle(G.filter(function(x){return x[3]==="Vacunas"}));var creds=shuffle(G.filter(function(x){return x[3]==="CRED"}));gorder=shuffle(vacs.slice(0,PER_TOPIC).concat(creds.slice(0,PER_TOPIC)));gi=0;gscore=0;gQ()}
+function gQ(){
+  stopSpeak();var it=gorder[gi];
+  gs.innerHTML='<div class="g-top"><span>'+it[3]+' · Pregunta '+(gi+1)+' de '+NQ+'</span><span>Aciertos: '+gscore+'</span></div><div class="g-prog" role="progressbar" aria-valuemin="0" aria-valuemax="'+NQ+'" aria-valuenow="'+gi+'"><i style="width:'+(gi/NQ*100)+'%"></i></div><p class="g-q">“'+it[0]+'”</p><div class="g-btns"><button class="g-btn" type="button" data-v="0">✕ Es un mito</button><button class="g-btn v" type="button" data-v="1">✓ Es verdad</button></div><div class="g-fb" id="g-fb" aria-live="polite" hidden></div>';
+  [].forEach.call(gs.querySelectorAll(".g-btn"),function(b){b.onclick=function(){gAns(b.getAttribute("data-v")==="1")}});
+}
+function gAns(sel){
+  var it=gorder[gi],ok=(sel===it[1]);if(ok)gscore++;
+  [].forEach.call(gs.querySelectorAll(".g-btn"),function(b){var v=b.getAttribute("data-v")==="1";b.disabled=true;if(v===it[1])b.classList.add("right");else if(v===sel)b.classList.add("wrong")});
+  var fb=document.getElementById("g-fb"),msg=(ok?"¡Correcto! ":"No exactamente. ")+(it[1]?"Esto es una verdad. ":"Esto es un mito. ")+it[2];
+  fb.innerHTML='<p><b>'+(ok?"¡Correcto!":"No exactamente.")+"</b> "+(it[1]?"Esto es una <b>verdad</b>.":"Esto es un <b>mito</b>.")+"</p><p>"+it[2]+"</p>";
+  fb.appendChild(spkBtn(function(){return msg}));
+  var nx=document.createElement("button");nx.type="button";nx.className="cta";nx.textContent=gi+1<NQ?"Siguiente":"Ver mi resultado";nx.onclick=function(){gi++;if(gi<NQ)gQ();else gEnd()};
+  fb.appendChild(document.createElement("br"));fb.appendChild(nx);fb.hidden=false;nx.focus();
+}
+function gEnd(){
+  stopSpeak();var n=NQ,m=gscore>=n*0.8?"¡Excelente! Sabes mucho sobre CRED y vacunas.":gscore>=n*0.5?"¡Muy bien! Sigue aprendiendo sobre CRED y vacunas.":"Buen intento. Las dudas se resuelven preguntando: el personal de salud te puede ayudar.";
+  gs.innerHTML='<div class="g-prog" aria-hidden="true"><i style="width:100%"></i></div><p class="g-score">'+gscore+' de '+n+'</p><p class="g-intro">'+m+'</p><div class="g-end"><button class="cta" id="g-again" type="button">Jugar de nuevo</button><a class="cta ghost" href="#asistente">Preguntar en el chat</a></div>';
+  document.getElementById("g-again").onclick=gStart;
+}
+gIntro();
+
+// ---- CRED (control de crecimiento y desarrollo) ----
+ICO.baby='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.500 14.500c1 1.500 2 2 3.500 2s2.500-.5 3.500-2M9 10h.01M15 10h.01M12 3c1 0 2 .7 2 1.500"/></svg>';
+FAQ.splice(1,0,["baby","CRED: control del niño","cred"]);
+QTXT.cred="Quiero información sobre el CRED (control de crecimiento y desarrollo)";
+var CREDN="\n\n*Información según la norma técnica vigente del Minsa (NTS N.° 238-MINSA/DGIESP-2025). Tus fechas las indica el personal de salud.*";
+T.cred="**CRED: control de crecimiento y desarrollo**\nTambién se le llama *control del niño sano*. Según la norma del Minsa, es para niñas y niños desde que nacen hasta los 11 años, 11 meses y 29 días. Lo realiza una enfermera o un médico para vigilar cómo crecen y se desarrollan, detectar riesgos a tiempo y acompañar a la familia en su cuidado. Dura en promedio 30 minutos.\n\n**Elige qué quieres saber:**"+CREDN;
+T.cred_calendario="**¿Cuántos controles CRED y cuándo?**\n• **Recién nacido (0 a 28 días):** 3 controles. El 1.° antes de los 7 días de vida (desde las 48 horas del alta; puede ser en el centro de salud o en tu casa), el 2.° entre los 7 y 14 días y el 3.° entre los 14 y 21 días.\n• **De 29 días a 11 meses:** 7 controles, a los 1, 2, 3, 4, 6, 7 y 9 meses.\n• **1 año:** 4 controles, a los 12, 15, 18 y 21 meses.\n• **2, 3 y 4 años:** 2 controles por cada año de edad, uno cada 6 meses (por ejemplo, a los 2 años y a los 2 años y 6 meses).\n• **De 5 a 11 años:** 1 control al año.\n\nEl intervalo se cuenta desde la fecha de tu último control. En cada control te indicarán la fecha del siguiente."+CREDN;
+T.cred_hacen="**¿Qué se hace en un control CRED?**\n• Se revisan sus antecedentes y se hace un examen físico completo (incluye vista, oído, cadera, boca y piel).\n• Se miden el peso, la talla y el perímetro de la cabeza (en niños de 5 años a más: peso, estatura y perímetro abdominal).\n• Se vigila su desarrollo y se aplican pruebas según la edad.\n• A los 24 meses se aplica a todos los niños un cuestionario para detectar signos de autismo (M-CHAT-R/F).\n• Se revisan sus vacunas, el hierro, la vitamina A y los resultados de laboratorio.\n• Recibes consejería de lactancia, alimentación, salud bucal, juego y crianza.\n• También te preguntan cómo estás tú (ánimo, estrés, alcohol y violencia) en momentos clave, como al mes y a los 12 meses de tu bebé, porque tu bienestar también cuida al niño.\n• Si hay algo que atender, te derivan o programan citas de seguimiento."+CREDN;
+T.cred_llevar="**¿Qué debo llevar al control CRED?**\n• La **Libreta de Cuidado Integral de Salud de la Niña y del Niño**. Según la norma, se entrega gratis en el primer control (física o digital) y ahí se anotan su crecimiento, desarrollo y vacunas.\n• El DNI de tu hijo (si aún no lo tiene, el certificado de nacido vivo) y tu DNI.\n• En los primeros controles, tu carné de atención prenatal o materna.\n• Ropa fácil de quitar, para pesar y medir bien.\n• Tus dudas anotadas: alimentación, sueño, llanto o desarrollo.\n\nConsulta en el Centro de Salud Mirones cómo sacar tu cita y el horario de CRED.";
+T.cred_crecimiento="**¿Cómo saben si mi hijo crece bien?**\nEn cada control se mide su peso, su talla y el perímetro de su cabeza, y se anotan en una **curva de crecimiento**. No importa solo el número de un día: se mira la **tendencia** de un control a otro.\n• **Crecimiento adecuado:** la curva de tu hijo sube de forma paralela a la curva de referencia.\n• **Señal de alerta:** la curva cambia de carril, baja, sube demasiado o se queda estancada.\n\nSi hay una alerta, te dan consejería y citas de seguimiento cada 7 a 15 días, y si no mejora te derivan con un médico o nutricionista. Cada niño tiene su propia velocidad de crecimiento: **el personal de salud te explicará el resultado de tu hijo**."+CREDN;
+T.cred_desarrollo="**Desarrollo: vigilancia y pruebas**\nEn cada control se vigila cómo se mueve, habla, juega y se relaciona tu hijo. Además, se aplica el **tamizaje EDI** (Evaluación del Desarrollo Infantil) a los **1, 6, 9, 18, 30, 42 y 60 meses**.\n\n**Resultado de la prueba EDI:**\n• **Verde:** su desarrollo es el esperado para su edad.\n• **Amarillo:** necesita apoyo en algunas habilidades. Te dan pautas, programan sesiones semanales de Atención Temprana del Desarrollo y repiten la prueba en el siguiente control.\n• **Rojo:** riesgo de retraso. Lo derivan con un médico o un psicólogo para una evaluación más profunda y programan su seguimiento.\n\nEs una prueba de tamizaje, no un diagnóstico. Actuar temprano puede marcar la diferencia."+CREDN;
+T.cred_hierro="**Hierro, anemia y otros suplementos**\nLa anemia por falta de hierro afecta el desarrollo del cerebro y el rendimiento escolar. Por eso, en el CRED se previene y se descarta (según la NTS 213-MINSA/DGIESP-2024 sobre anemia):\n• **Hierro** (gotas o jarabe; desde los 6 meses también hay micronutrientes en sobre): si tu hijo nació a término y con buen peso, empieza a los **4 meses**; si nació prematuro o con bajo peso, a los **30 días de vida**. Luego continúa por periodos de 6 meses seguidos, según su edad y su hemoglobina. La cantidad y el tiempo los indica el personal de salud: no cambies la dosis.\n• Si tiene menos de 6 meses, dale de lactar primero; si es mayor, dale el suplemento junto con su refrigerio, de preferencia sin leche.\n• Es normal que las gotas o el jarabe cambien el color de las heces; pasa al terminar el consumo.\n• **Hemoglobina:** un examen de sangre, según la edad, para saber si hay anemia.\n• **Vitamina A:** de 6 a 11 meses se entrega una sola vez; de 12 a 59 meses, una vez cada 6 meses.\n• **Parásitos:** desde el primer año se pide cada año un examen de heces (test de Graham y examen seriado).\n• Desde los 6 meses, incluye en su comida alimentos ricos en hierro: sangrecita, bazo, hígado, carnes rojas y pescado."+CREDN;
+T.cred_lactancia="**Lactancia y alimentación (según el Minsa)**\n• **Hasta los 6 meses:** solo leche materna, a libre demanda, sin agua ni otros alimentos. Si te sientes agobiada, busca apoyo de tu familia y del personal de salud.\n• **Desde los 6 meses:** empieza la alimentación complementaria y sigue dando pecho hasta los 2 años o más. Comienza con puré o papilla y ve aumentando la consistencia: medio plato de comida a los 6 meses, hasta un plato al año de edad.\n• Incluye todos los días alimentos de origen animal ricos en hierro (sangrecita, bazo, hígado, carnes, pescado y huevo), con verduras y frutas.\n• Evita agregar azúcar a sus comidas y bebidas, y retrasa los azúcares todo lo posible hasta los 2 años.\n• Lávate las manos y lava las del niño antes de comer.\n\nEn tu control CRED te explicarán las cantidades y texturas para su edad."+CREDN;
+T.cred_signos="⚠️ **Lleva a tu hijo de inmediato al centro de salud si:**\n• No lacta bien o se ahoga con la leche.\n• Tiene fiebre mayor de 38 °C que no baja con baños de agua tibia ni con paracetamol.\n• Tiene vómitos frecuentes.\n• Está muy adormecido, duerme mucho más de lo habitual o está inconsciente.\n• Tiene dificultad para respirar (respira rápido y agitado, o se le hunde la piel entre las costillas).\n• No puede tomar líquidos con facilidad.\n• Tiene diarrea: más de 10 veces al día, o 4 veces al día en abundante cantidad.\n• Sus labios o su piel se ven azulados o morados.\n• Tiene convulsiones o temblor sin control.\n• Su llanto es distinto al habitual (muy largo, muy corto o no se calma con nada).\n• No responde a ruidos fuertes.\n\nSi es grave, llama al SAMU: **106**.";
+
+var ifi=R.findIndex(function(r){return r[0]==="fiebre"});
+R.splice(ifi,0,
+["cred_hierro",/(hierro|anemia|hemoglobina|sulfato ferroso|parasit)/],
+["cred_lactancia",/(lactancia|leche materna|alimentacion complementaria|papilla|primera comida|empezar a comer|sangrecita|que le doy de comer)/],
+["cred_signos",/((no quiere|no puede|no deja) (lactar|comer|tomar|mamar|beber)|vomita todo|esta muy decaid)/],
+["cred_calendario",/(cuando (le|lo|la) toca (su|el) control|calendario de controles|cuantos controles|cada cuanto (debo |tengo que |hay que )?(llevar|control)|frecuencia de (los )?controles|cuando (debo|tengo que) llevar(le)? (a mi|al) (bebe|nino|nina|hijo|hija) al control)/],
+["cred_llevar",/(que (debo|tengo que|hay que) llevar (al|a su|para el) (control|cred)|que llevar (al|a) (control|cred))/],
+["cred_hacen",/(que (le )?(hacen|hace|se hace)( a (mi|su) (bebe|nino|nina|hijo|hija))? en (el|su) (control|cred)|en que consiste (el|su) (control|cred))/],
+["cred",/(\bcred\b|control de crecimiento|crecimiento y desarrollo|control del nino|control del bebe|nino sano|peso y talla|talla y peso|desarrollo psicomotor|psicomotor)/]);
+R[R.findIndex(function(r){return r[0]==="embarazo"})][1]=/(embaraz|gestan|lactan|amamant|de lactar|lactando|dando pecho)/;
+var SUB=[["¿Cuántos controles y cuándo?","cred_calendario"],["¿Qué hacen en el control?","cred_hacen"],["¿Qué debo llevar?","cred_llevar"],["¿Crece bien mi hijo?","cred_crecimiento"],["Desarrollo y prueba EDI","cred_desarrollo"],["Hierro, vitamina A y exámenes","cred_hierro"],["Lactancia y alimentación","cred_lactancia"],["Señales de alarma del niño","cred_signos"]];
+var ic=R.findIndex(function(r){return r[0]==="cred_calendario"});
+R.splice(ic,0,["cred_desarrollo",/(\bedi\b|huanca|semaforo|tamizaje del desarrollo|tamizaje de desarrollo|vigilancia del desarrollo|hitos|m-?chat|autismo|atencion temprana|\batd\b)/],["cred_crecimiento",/(curva de crecimiento|crece bien|creciendo bien|bajo peso|sobrepeso|desnutricion|percentil|perimetro cefalico|no sube de peso|no aumenta de peso)/]);
+R[R.findIndex(function(r){return r[0]==="cred_hierro"})][1]=/(hierro|anemia|hemoglobina|sulfato ferroso|parasit|desparasit|test de graham|vitamina a\b)/;
+function subBtns(bub){var d=document.createElement("div");d.className="agebtns";SUB.forEach(function(a){var b=document.createElement("button");b.type="button";b.textContent=a[0];b.onclick=function(){ask(a[0],a[1])};d.appendChild(b)});bub.appendChild(d)}
+[].forEach.call(document.querySelectorAll("[data-ask]"),function(b){b.onclick=function(){var k=b.getAttribute("data-ask");document.getElementById("asistente").scrollIntoView({behavior:"smooth"});ask(QTXT[k],k)}});
+document.getElementById("cred-ask").onclick=function(){document.getElementById("asistente").scrollIntoView({behavior:"smooth"});ask(QTXT.cred,"cred")};
+// ---- Vacunas según la edad exacta (Esquema Nacional de Vacunación del Minsa, actualizado en 2026) ----
+var pendingAge=false,VACQ=null,VACN=null;
+var VCONF="\n\n*Según el Esquema Nacional de Vacunación del Minsa (NTS 196-2022, actualizada en 2026). Tus vacunas quedan registradas en el sistema: confirma con el personal de salud del Centro de Salud Mirones qué dosis ya recibió y cuáles faltan.*";
+var VAC=[
+[0,"Al nacer",["BCG (tuberculosis)","Hepatitis B","Nirsevimab, anticuerpo contra el virus respiratorio sincitial (VRS), según temporada e indicación del personal de salud"],"BCG, hepatitis B y nirsevimab"],
+[2,"2 meses",["Pentavalente (1.ª dosis)","IPV (1.ª dosis contra la polio)","Rotavirus (1.ª dosis)","Neumococo (1.ª dosis)"],"pentavalente, IPV, rotavirus y neumococo (1.ª dosis)"],
+[4,"4 meses",["Pentavalente (2.ª dosis)","IPV (2.ª dosis contra la polio)","Rotavirus (2.ª dosis)","Neumococo (2.ª dosis)"],"pentavalente, IPV, rotavirus y neumococo (2.ª dosis)"],
+[6,"6 meses",["Pentavalente (3.ª dosis)","IPV (3.ª dosis contra la polio)","Influenza (1.ª dosis)"],"pentavalente, IPV (3.ª dosis) e influenza (1.ª dosis)"],
+[7,"7 meses",["Influenza (2.ª dosis)"],"influenza (2.ª dosis)"],
+[12,"12 meses",["SPR: sarampión, paperas y rubéola (1.ª dosis)","Neumococo (3.ª dosis, refuerzo)","Varicela (dosis única)"],"SPR (1.ª dosis), neumococo (refuerzo) y varicela"],
+[18,"18 meses",["SPR (2.ª dosis)","DPT (1.er refuerzo)","Polio (refuerzo)"],"SPR (2.ª dosis), DPT y polio (1.er refuerzo)"],
+[48,"4 años",["DPT (2.º refuerzo)","Polio (2.º refuerzo)"],"DPT y polio (2.º refuerzo)"]
+];
+var VBTN=[["Recién nacido",0,"a un recién nacido"],["2 meses",2],["4 meses",4],["6 meses",6],["7 meses",7],["12 meses",12],["18 meses",18],["2 años",24],["3 años",36],["4 años",48],["5 a 8 años",72,"de 5 a 8 años"],["9 a 17 años",120,"de 9 a 17 años"],["Adultos (18 a 59)",300,"a adultos de 18 a 59 años"],["60 años o más",780,"a personas de 60 años o más"],["Gestante","g"]];
+function ageLabel(M){if(M===0)return"recién nacido";if(M<24)return M+(M===1?" mes":" meses");var y=Math.floor(M/12),r=M%12;return y+(y===1?" año":" años")+(r?" y "+r+(r===1?" mes":" meses"):"")}
+function vacAnswer(q){
+  var M=q.M,age=q.hdr||(M===0?"recién nacido":ageLabel(M)),items=[];
+  if(q.gest||M==="g"){
+    items=["Influenza","Tdap (entre las semanas 20 y 36)","Hepatitis B, si falta completar el esquema","Vacuna contra el VRS (entre las semanas 32 y 36)"];
+  }else if(M===0){
+    items=["BCG","Hepatitis B","Nirsevimab, según indicación del personal de salud"];
+  }else if(M===2){items=["Pentavalente (1.ª dosis)","IPV (1.ª dosis contra la polio)","Rotavirus (1.ª dosis)","Neumococo (1.ª dosis)"];
+  }else if(M===4){items=["Pentavalente (2.ª dosis)","IPV (2.ª dosis contra la polio)","Rotavirus (2.ª dosis)","Neumococo (2.ª dosis)"];
+  }else if(M===6){items=["Pentavalente (3.ª dosis)","IPV (3.ª dosis contra la polio)","Influenza (1.ª dosis)"];
+  }else if(M===7){items=["Influenza (2.ª dosis)"];
+  }else if(M===12){items=["SPR (1.ª dosis)","Neumococo (refuerzo)","Varicela","Influenza (dosis anual)"];
+  }else if(M===18){items=["SPR (2.ª dosis)","DPT (1.er refuerzo)","Refuerzo contra la polio (IPV o APO, según indicación)","Influenza (dosis anual)"];
+  }else if(M===48){items=["DPT (2.º refuerzo)","Polio (2.º refuerzo)","Influenza (dosis anual)"];
+  }else if(M>12&&M<60){items=["Influenza (dosis anual)"];
+  }else if(M>=108&&M<=216){items=["VPH (dosis única, de 9 a 17 años; puede completarse hasta los 18)"];
+  }else if(M>=720){items=["Influenza (dosis anual)","Neumococo","Refuerzo dT, según antecedente"];
+  }else if(M>=216){items=["Refuerzo dT, según antecedente"];
+  }else{items=["No hay una vacuna programada específicamente para esta edad en el esquema regular."]}
+  return "**Vacunas para "+age+":**\n"+items.map(function(x){return "• "+x}).join("\n")+"\n\nEn Mirones, la disponibilidad puede variar; ven al centro para confirmar el stock y revisar el carné.";
+}
+function credAgeAnswer(M){
+  if(M===0)return "Sí: en la etapa de recién nacido corresponden **3 controles CRED**; el primero se realiza desde las 48 horas del alta y antes de los 7 días. Consulta en el centro la fecha exacta.";
+  if(M<12){var due=[1,2,3,4,6,7,9].indexOf(M)!==-1;return due?"Sí: a los **"+ageLabel(M)+"** corresponde control CRED." : "A los **"+ageLabel(M)+"** no figura un control CRED programado justo en ese mes."}
+  if(M===12||M===15||M===18||M===21)return "Sí: a los **"+ageLabel(M)+"** corresponde control CRED.";
+  if(M>=24&&M<60)return "Sí: entre los 2 y 4 años corresponden **2 controles CRED por año**, cada 6 meses. La fecha exacta depende del último control.";
+  if(M>=60&&M<144)return "Sí: entre los 5 y 11 años corresponde **1 control CRED al año**. Confirma la fecha según su último control.";
+  return "El CRED está dirigido a niñas y niños hasta los 11 años, 11 meses y 29 días.";
+}
+function ageAnswer(q){
+  var M=q.M;
+  if(M!==undefined&&M<144)return "**Para "+(q.hdr||ageLabel(M))+":**\n\n**Control CRED:** "+credAgeAnswer(M)+"\n\n"+vacAnswer(q)+"\n\nAcércate al **Centro de Salud Mirones** para revisar el carné y confirmar la fecha del control.";
+  return vacAnswer(q)+"\n\nAcércate al **Centro de Salud Mirones** para que el personal revise el carné y confirme las vacunas.";
+}
+var VN=[["bcg",/(bcg|tubercul)/],["hb",/hepatitis b/],["penta",/(pentavalente|dpt.*(hepatitis|hib))/],["hexa",/hexavalente/],["rota",/rotavirus/],["neu",/(neumococ|neumonia)/],["flu",/(influenza|gripe)/],["spr",/(\bspr\b|sarampion|paperas|rubeola|triple viral)/],["var",/varicela/],["polio",/(polio|\bapo\b|\bipv\b)/],["dpt",/(\bdpt\b|difteria|tos ferina)/],["vph",/(\bvph\b|papiloma)/],["fa",/(fiebre amarilla|amarilica)/],["tdap",/tdap/],["dt",/(\bdt\b|tetano)/],["nirs",/(nirsevimab|\bvrs\b|sincitial)/]];
+var VD={penta:"**Pentavalente:** protege contra difteria, tétanos, tos ferina, hepatitis B e infecciones por Hib. En la pauta usada por el Centro de Salud Mirones, se administra a los **2, 4 y 6 meses**, junto con IPV para polio.",bcg:"**BCG** (tuberculosis): una dosis **al nacer**.",hb:"**Hepatitis B:** una dosis al nacer; luego forma parte de la pentavalente en la pauta usada por el establecimiento.",hexa:"La hexavalente figura en el esquema nacional publicado. Consulta en el Centro de Salud Mirones la vacuna disponible y la pauta que aplicarán.",rota:"**Rotavirus:** 2 dosis, a los **2 y 4 meses**. La 1.ª dosis se aplica hasta los 3 meses y 21 días, y la 2.ª hasta los 11 meses y 29 días.",neu:"**Neumococo:** 3 dosis en niños, a los **2, 4 y 12 meses**. También se aplica a adultos mayores de 60 años.",flu:"**Influenza:** a los **6 y 7 meses** (2 dosis la primera vez), luego **una dosis cada año** de los 12 meses a los 4 años; también en adultos mayores de 60 años, gestantes y personas con condiciones de riesgo.",spr:"**SPR** (sarampión, paperas y rubéola): 2 dosis, a los **12 y 18 meses**.",var:"**Varicela:** dosis única a los **12 meses**.",polio:"**Polio:** va dentro de la hexavalente (2, 4 y 6 meses). Refuerzos a los **18 meses y a los 4 años**.",dpt:"**DPT** (difteria, tos ferina y tétanos): refuerzos a los **18 meses y a los 4 años**.",vph:"**VPH:** dosis única para niñas y niños, preferentemente entre los **9 y 17 años** (puede completarse hasta los 18).",fa:"**Fiebre amarilla:** dosis única, según la zona de residencia o si se viaja a la selva (en zonas de riesgo puede empezar a los 12 meses).",tdap:"**Tdap** (difteria, tétanos y tos ferina): en cada embarazo, entre las semanas **20 y 36**.",dt:"**dT** (difteria y tétanos): refuerzo en adolescentes y adultos, según el antecedente de vacunación.",nirs:"**Nirsevimab** (anticuerpo contra el VRS): una dosis en recién nacidos y lactantes de hasta 6 meses, según temporada e indicación. En gestantes, la vacuna contra el VRS se aplica entre las semanas 32 y 36."};
+function vacNames(n){return VN.filter(function(v){return v[1].test(n)}).map(function(v){return v[0]})}
+var NOVAC=/(horario|ubicacion|donde (queda|esta|estan|se ubica)|direccion|carne|carnet|descarg|certificado|gratis|gratuit|cuesta|costo|precio|pagar|autismo|mito|causan|danan|peligro|segur|riesgo|obligatori|despues de|reaccion|efecto|fiebre|dolor|duele|hinchad|enrojec|alerg|cuidado|banar|ducha|contacto|formulario)/;
+var VNAMES=/(bcg|tubercul|hepatitis b|hexavalente|pentavalente|rotavirus|neumococ|influenza|gripe|\bspr\b|sarampion|paperas|rubeola|varicela|polio|\bapo\b|\bipv\b|\bdpt\b|difteria|tos ferina|\bvph\b|papiloma|fiebre amarilla|amarilica|tdap|\bdt\b|tetano|nirsevimab|\bvrs\b)/;
+function vacIntent(n){
+  if(NOVAC.test(n))return null;
+  if(/(que vacunas?|cuales vacunas?|vacunas? (le|me|les|nos) (toca|tocan|corresponde|corresponden|faltan?)|(le|me|nos) tocan?\b|toca ponerle|toca ponerme|corresponde(n)? (a|por) (su|mi) edad|esquema|calendario|que (le|me) (pongo|ponen|aplican)|proxima vacuna|siguiente vacuna|cuando (le|me) toca|vacunas por edad|segun (su|mi) edad|a que edad (se |le |me )?(pone|ponen|aplica|aplican|vacuna|debe|deben)|(quiero|necesito|debo|hay que|tengo que) vacunar|llevar(lo|la) a vacunar|inmuniz)/.test(n))return"ask";
+  if(/^(las |mis |sus |la |una |unas )?vacunas?$/.test(n.trim().replace(/[¿?!.]/g,"")))return"ask";
+  if(VNAMES.test(n)&&/(cuando|a que edad|que edad|cuantas|cuantos|toca|corresponde|se pone|se aplica|se ponen|ponerle|ponerme|dosis|necesita|debo)/.test(n))return"name";
+  return null;
+}
+function parseAge(n){
+  if(/(embaraz|gestan)/.test(n))return{gest:1};
+  if(/(recien nacid|al nacer|acaba de nacer)/.test(n))return{M:0};
+  if(/(adulto mayor|abuelo|abuela|tercera edad)/.test(n))return{M:780};
+  if(/adolescente/.test(n)&&!/\d/.test(n))return{M:156};
+  var M=null,ys=n.match(/(\d{1,3})\s*anos?\b/),ms=n.match(/(\d{1,2})\s*mes(?:es)?\b/),ws=n.match(/(\d{1,2})\s*semanas?\b/),ds=n.match(/(\d{1,3})\s*dias?\b/);
+  if(/ano y medio/.test(n))M=18;
+  else if(ys||ms)M=(ys?+ys[1]*12:0)+(ms?+ms[1]:0);
+  else if(ws)M=Math.floor(+ws[1]/4.345);
+  else if(ds)M=Math.floor(+ds[1]/30.4);
+  if(M!==null)return M<=1320?{M:M}:null;
+  var pl=n.trim().match(/^(?:tengo |tiene |de )?(\d{1,3})(?: de edad)?[.!?]*$/);
+  if(pl){var v=+pl[1];if(v>=5&&v<=110)return{M:v*12};if(v>=1)return{amb:v}}
+  return null;
+}
+function onlyAge(n){return n.replace(/recien nacido|semanas?|meses|anos?|medio|tiene|tengo|nino|nina|hijo|hija|bebe|edad|dias?|mes|mi|de|un|una|el|la|y|\d+|[^a-z]/g,"")===""}
+function match(text){
+  var n=norm(text);
+  if(R[0][1].test(n))return"datos";
+  if(R[1][1].test(n))return"alarma";
+  var sh=n.length<=160,vi=sh?vacIntent(n):null,ag=sh?parseAge(n):null;
+  if(ag&&(vi||(pendingAge&&onlyAge(n)))){VACQ=ag;return ag.amb?"vac_amb":(ag.gest?"embarazo":"vac")}
+  if(vi==="name"){VACN=vacNames(n);return"vac_name"}
+  if(vi==="ask")return"vac_ask";
+  if(n.length<=140)for(var i=2;i<R.length;i++)if(R[i][1].test(n))return R[i][0];
+  if(sh&&/vacun/.test(n)&&!NOVAC.test(n))return"vac_ask";
+  return null;
+}
+T.vac_ask="Para decirte **exactamente qué vacunas corresponden**, necesito la **edad**. Escríbela en el chat (por ejemplo: *4 meses*, *1 año y 6 meses*, *7 años* o *65 años*) o elige una opción:";
+function vacBtns(bub){var d=document.createElement("div");d.className="agebtns";VBTN.forEach(function(a){var b=document.createElement("button");b.type="button";b.textContent=a[0];b.onclick=function(){if(a[1]==="g"){ask("Vacunas para: gestante","embarazo")}else{VACQ={M:a[1],hdr:a[2]};ask("Vacunas para: "+a[0],"vac")}};d.appendChild(b)});bub.appendChild(d)}
+function ambBtns(bub,v){var d=document.createElement("div");d.className="agebtns";[[v+" meses",v],[v+(v===1?" año":" años"),v*12]].forEach(function(a){var b=document.createElement("button");b.type="button";b.textContent=a[0];b.onclick=function(){VACQ={M:a[1]};ask("Vacunas para: "+a[0],"vac")};d.appendChild(b)});bub.appendChild(d)}
+function local(k,fromChip){
+  var t=bot(DOTS),txt=k==="vac"?ageAnswer(VACQ):k==="vac_name"?VACN.map(function(x){return VD[x]}).join("\n\n")+"\n\nPara decirte **exactamente qué le corresponde**, dime la **edad** (por ejemplo: *4 meses*, *3 años* o *65 años*) o elige una opción:":k==="vac_amb"?"¿La edad es de **"+VACQ.amb+" meses** o de **"+VACQ.amb+" años**? Elige una opción o escribe la edad completa.":T[k];
+  setTimeout(function(){
+    t.innerHTML=fmt(txt)+((fromChip||/^(datos|alarma|saludo|gracias|vac.*)$/.test(k))?"":HINT);
+    var bub=t.parentNode;
+    if(k==="vac_amb")ambBtns(bub,VACQ.amb);
+    else if(k==="vac_ask"||k==="vac_name"||k==="vac_amb")vacBtns(bub);
+    else if(/^cred/.test(k))subBtns(bub);
+    if(k==="alarma"||k==="datos"||k==="cred_signos")bub.parentNode.classList.add("err");
+    addSpeak(t);push("model",txt);done();
+  },350);
+}
+function ask(text,key){
+  if(busy)return;busy=true;s.disabled=true;stopSpeak();
+  [].forEach.call(log.querySelectorAll(".quick-prompts"),function(el){el.remove()});
+  noFocus=!!key;me(text);push("user",text);
+  var k=key||match(text);
+  if(k==="esquema")k="vac_ask";
+  if(!key&&k&&k===lastKey&&k!=="datos"&&k!=="alarma"&&!/^vac/.test(k))k=null; // misma pregunta otra vez: pasa a la IA
+  pendingAge=!!k&&/^vac/.test(k);
+  if(k){lastKey=k;local(k,!!key);return}
+  lastKey=null;api(text);
+}
+FAQ.forEach(function(f){var b=document.createElement("button");b.type="button";b.innerHTML=ICO[f[0]]+f[1];b.onclick=function(){if(f[2]==="juego"){document.getElementById("juego").scrollIntoView({behavior:"smooth"})}else ask(QTXT[f[2]],f[2])};document.getElementById("chips").appendChild(b)});
+document.getElementById("f").onsubmit=function(e){e.preventDefault();var v=q.value.trim();if(!v)return;q.value="";ask(v)};
+document.getElementById("reset").onclick=function(){stopSpeak();hist=[];apiN=0;cache={};lastKey=null;pendingAge=false;log.innerHTML="";welcome()};
+welcome();
+openAviso();
+</script>
+</body>
+</html>
