@@ -1,5 +1,10 @@
-// CRED y Vacunas Mirones · función de Netlify. La clave se guarda en Netlify como variable GEMINI_API_KEY (nunca en el código).
-const MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite"; // cámbialo por el modelo que veas en Google AI Studio
+// CRED y Vacunas Mirones · función de Netlify (sintaxis moderna).
+// Usa el AI Gateway de Netlify (no necesita clave). Si falla, intenta con la clave propia guardada
+// en Netlify como GEMINAPY (o GEMINI_USER_API_KEY). Las claves nunca van en el código ni en el HTML.
+import { GoogleGenAI } from "@google/genai";
+
+const MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+const FALLBACK_MODEL = "gemini-flash-lite-latest";
 
 const SYSTEM = `Eres el asistente virtual de CRED y Vacunas Mirones, del Centro de Salud Mirones, en Lima, Perú. Orientas a pacientes sobre vacunas y sobre qué hacer después de vacunarse.
 Reglas:
@@ -26,10 +31,9 @@ const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "
 const ALARMA = /(no (puedo|puede|pueden) respirar|dificultad (para|al) respirar|(me|le) falta el aire|se ahoga|ahogo|silbido en el pecho|convuls|desmay|inconsciente|no reacciona|no despierta|muy dormid|hinchazon.*(cara|labio|garganta|lengua|boca)|(cara|labios|garganta|lengua|boca) hinchad|labios (morados|azules)|se puso morad|ronchas (por todo|en todo)|urticaria en todo)/;
 const DATOS = /(\b\d{8}\b|\b9\d{8}\b|\b9\d{2}[ -]\d{3}[ -]\d{3}\b)/; // DNI (8 dígitos) o celular peruano
 
-const json = (code, obj) => ({
-  statusCode: code,
-  headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
-  body: JSON.stringify(obj)
+const json = (code, obj) => Response.json(obj, {
+  status: code,
+  headers: { "Cache-Control": "no-store" }
 });
 
 // Límite por IP (20 mensajes por minuto). Es un freno básico: en Netlify cada instancia tiene su propia memoria.
@@ -43,46 +47,53 @@ function limited(ip) {
   return arr.length > 20;
 }
 
-async function callGemini(KEY, contents) {
-  for (let intento = 0; intento < 2; intento++) {
-    const ctl = new AbortController();
-    const timer = setTimeout(() => ctl.abort(), 20000);
-    try {
-      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`, {
-        method: "POST",
-        signal: ctl.signal,
-        headers: { "Content-Type": "application/json", "x-goog-api-key": KEY },
-        body: JSON.stringify({
-          systemInstruction: { parts: [{ text: SYSTEM }] },
+// Clientes: 1) AI Gateway de Netlify (credenciales automáticas); 2) clave propia, directo a Google.
+function clients() {
+  const list = [];
+  try { list.push({ name: "netlify-ai-gateway", ai: new GoogleGenAI({}) }); } catch (e) { console.error("Gateway no disponible", e.message); }
+  const own = process.env.GEMINAPY || process.env.GEMINI_USER_API_KEY;
+  if (own) list.push({
+    name: "clave-propia",
+    ai: new GoogleGenAI({ apiKey: own, httpOptions: { baseUrl: "https://generativelanguage.googleapis.com" } })
+  });
+  return list;
+}
+
+const withTimeout = (p, ms) => Promise.race([
+  p, new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), ms))
+]);
+
+async function generate(contents) {
+  for (const { name, ai } of clients()) {
+    for (const model of [...new Set([MODEL, FALLBACK_MODEL])]) {
+      try {
+        const r = await withTimeout(ai.models.generateContent({
+          model,
           contents,
-          generationConfig: { temperature: 0.3, maxOutputTokens: 600 }
-        })
-      });
-      if (r.ok) return await r.json();
-      console.error("Gemini status", r.status);
-      if (![429, 500, 503].includes(r.status)) return null;
-    } catch (e) {
-      console.error("Gemini error", e.name);
-    } finally {
-      clearTimeout(timer);
+          config: { systemInstruction: SYSTEM, temperature: 0.3, maxOutputTokens: 1024 }
+        }), 20000);
+        const text = (r.text || "").trim();
+        if (text) return text;
+        console.error(`Respuesta vacía (${name}, ${model})`);
+      } catch (e) {
+        console.error(`Error IA (${name}, ${model}):`, e.status || "", (e.message || "").slice(0, 200));
+      }
     }
-    await new Promise(res => setTimeout(res, 700));
   }
   return null;
 }
 
-exports.handler = async (event) => {
-  if (event.httpMethod !== "POST") return json(405, { error: "Método no permitido." });
-  const KEY = process.env.GEMINI_API_KEY;
-  if (!KEY) { console.error("Falta GEMINI_API_KEY"); return json(500, { error: FALLA_TXT }); }
+export default async (req) => {
+  if (req.method !== "POST") return json(405, { error: "Método no permitido." });
 
-  const h = event.headers || {};
-  const ip = h["x-nf-client-connection-ip"] || (h["x-forwarded-for"] || "").split(",")[0].trim() || "desconocida";
+  const ip = req.headers.get("x-nf-client-connection-ip") || (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "desconocida";
   if (limited(ip)) return json(429, { error: "Muchas consultas seguidas. Espera un minuto e intenta de nuevo." });
-  if ((event.body || "").length > 20000) return json(413, { error: "Mensaje demasiado largo." });
+
+  const raw = await req.text();
+  if (raw.length > 20000) return json(413, { error: "Mensaje demasiado largo." });
 
   let msgs;
-  try { msgs = JSON.parse(event.body || "{}").messages; } catch (e) { return json(400, { error: "Solicitud no válida." }); }
+  try { msgs = JSON.parse(raw || "{}").messages; } catch (e) { return json(400, { error: "Solicitud no válida." }); }
   if (!Array.isArray(msgs) || !msgs.length) return json(400, { error: "Escribe tu pregunta." });
 
   // Solo roles permitidos, texto recortado, máximo 8 mensajes, y que el último sea del usuario.
@@ -97,9 +108,9 @@ exports.handler = async (event) => {
   if (DATOS.test(last)) return json(200, { reply: PRIVACIDAD_TXT });
 
   const contents = clean.map(m => ({ role: m.role, parts: [{ text: m.text }] }));
-  const j = await callGemini(KEY, contents);
-  if (!j) return json(502, { error: FALLA_TXT });
-  const text = (j?.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("").trim();
-  if (!text) return json(200, { reply: "No pude darte una respuesta segura para eso. Consulta con el médico o la enfermera del establecimiento." });
+  const text = await generate(contents);
+  if (!text) return json(502, { error: FALLA_TXT });
   return json(200, { reply: text.slice(0, 1500) });
 };
+
+export const config = { path: "/api/chat" };

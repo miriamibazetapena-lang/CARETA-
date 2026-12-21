@@ -409,7 +409,7 @@ async function api(text){
   var nk=norm(text).trim(),t=bot(DOTS);
   if(cache[nk]){setTimeout(function(){t.innerHTML=fmt(cache[nk]);addSpeak(t);push("model",cache[nk]);done()},250);return}
   if(apiN>=MAXAPI){t.innerHTML=fmt("Por ahora alcanzaste el límite de consultas abiertas de esta conversación. Puedes continuar con las preguntas frecuentes o acercarte al Centro de Salud Mirones.");done();return}
-  if(location.protocol==="file:"){t.innerHTML=fmt("Para responder preguntas abiertas necesito conectarme con el asistente del sitio. Publica el proyecto completo en Netlify con la variable segura GEMINI_API_KEY configurada. Las preguntas frecuentes siguen disponibles aquí.");done();return}
+  if(location.protocol==="file:"){t.innerHTML=fmt("Para responder preguntas abiertas necesito conectarme con el asistente del sitio. Publica el proyecto completo en Netlify. Las preguntas frecuentes siguen disponibles aquí.");done();return}
   apiN++;
   try{
     var ctl=new AbortController(),tm=setTimeout(function(){ctl.abort()},35000);
